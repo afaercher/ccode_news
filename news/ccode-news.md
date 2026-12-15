@@ -7,6 +7,22 @@
 
 ## Neueste Änderungen
 
+### Woche 51 (14. Dezember 2026) — Announcements: Auto-Modell-Router für Claude Enterprise (Beta), eigene Home-Screen-Widgets mit Claude bauen (Beta)
+
+#### Announcement: Modell-Router „Auto“ für Claude Enterprise (Beta)
+
+- **Was:** In der vereinheitlichten Claude-Oberfläche (Chat + Cowork) gibt es für **Claude Enterprise** jetzt den Modell-Router **Auto** als Beta. Ist er vom Admin eingeschaltet, wird Auto zum Standard im Modell-Picker: Claude liest die **erste Nachricht** eines neuen Chats und wählt Modell und Effort — **Haiku 5.5** für kurze, einfache Aufgaben (E-Mail zusammenfassen, Daten extrahieren), **Sonnet 5.5** für Alltagsarbeit (Dokumente, Datensätze in verbundenen Apps), **Opus 5.5** für mehrstufige oder kritische Arbeit (Analyse, Strategie). Begrüßungen oder allgemeine Fragen starten auf Sonnet, bis eine konkrete Aufgabe erkennbar ist; danach bleibt der Chat in der Regel auf dem gewählten Modell, damit der Prompt-Cache erhalten bleibt (Cache-Treffer ca. 5–10 % der normalen Input-Kosten). Laut Anthropic-Tests insgesamt etwa kostenneutral; Organisationen, die bisher auf kleinere Modelle festgelegt waren, zahlen tendenziell etwas mehr. Kein Aufpreis für den Router, abgerechnet wird das gewählte Modell. Neue **Analytics-Seite** zeigt Nutzung, Modellverteilung und Kostenentwicklung seit Aktivierung. Achtung: Auto **überschreibt** gesetzte Modell-/Effort-Limits für Haiku/Sonnet/Opus 5.5 (Limits für andere Modelle wie Fable bleiben); nicht verfügbar im Efficient-Mode sowie vorerst nicht bei ZDR, HIPAA-ready-Konfiguration oder kundenverwalteten Schlüsseln (CMEK).
+- **Einsatz:** Opt-in durch Admins für die ganze Organisation oder für Custom Roles (Anleitung im Help Center); Mitglieder können im Picker weiterhin jedes freigegebene Modell manuell wählen. Beitrag: `claude.com/resources/articles/auto-model-router`.
+- **Mehrwert:** Komplexe Aufgaben bekommen automatisch ein starkes Modell, einfache verbrauchen nicht unnötig Frontier-Budget — ohne dass jedes Teammitglied die Modellwahl lernen muss. Für Admins eine Alternative zu pauschalen „alle auf Sonnet“-Vorgaben. Kein Claude-Code-Feature, aber relevant für Teams, die Claude Enterprise parallel zu Claude Code nutzen.
+- **Version:** Kein Claude-Code-Release (Product-Updates-Beitrag vom 14.12.2026)
+
+#### Announcement: Eigene Home-Screen-Widgets mit Claude bauen (iOS/Android, Beta)
+
+- **Was:** In der Claude-App lassen sich per Prompt eigene **Home-Screen-Widgets** für iPhone, iPad und Android erstellen (Beta für **Pro, Max und Ultra**). Ein Widget kann **eine** verbundene App (Connector) oder freigegebene Websites als Datenquelle nutzen und selbst Claude aufrufen (z. B. „was muss ich für das nächste Meeting wissen“). Beispiele: Meeting-Vorbereitung mit Beitritts-Button, Launch-Countdown mit offenen Aufgaben, scrollbare Bestellliste aus einer Tabelle mit Rückfragen (Android), Retro-Scoreboard. Widgets aktualisieren sich auch bei geschlossener App, meist alle **15–60 Minuten**; nach **sieben Tagen** ohne App-Öffnung pausieren die Updates. Erstellen und die Claude-Anfragen der Widgets zählen gegen das Nutzungslimit (darüber hinaus Usage-Credits, falls aktiviert). Unter Android zusätzlich Scrollen, Direkteingabe und Anpassung an das Hintergrundbild. Einschränkungen: noch kein Teilen, die meisten Gesundheits- und Finanz-Connectors nicht unterstützt.
+- **Einsatz:** Claude-App aktualisieren (iOS 26.4+ bzw. Android 12+), dann z. B. „Make me a Home Screen widget with my next meeting, what I need to know for it, and a button to join.“; auf dem iPhone: Home-Screen lange drücken → Bearbeiten → Widget hinzufügen → Claude → Widget auswählen. Beitrag: `claude.com/resources/articles/make-widgets`.
+- **Mehrwert:** Häufig benötigte Infos (nächstes Meeting, Launch-Status, Bestellungen) ohne App-Wechsel direkt auf dem Home-Screen — individuell gebaut, ohne selbst eine App zu programmieren. Kein Claude-Code-Feature.
+- **Version:** Kein Claude-Code-Release (Product-Updates-Beitrag vom 14.12.2026)
+
 ### Woche 50 (12. Dezember 2026) — Platform: Compliance API löscht Projekte der neuen Projekt-Ansicht; Doku: MCP-Skills mit API-Key/Console-Login und in VS Code fertig ausgerollt; Blog: Sechs Schritte für Verteidiger im KI-Umbruch
 
 #### Platform: Compliance API löscht Projekte und Dateien der neuen Projekt-Ansicht
