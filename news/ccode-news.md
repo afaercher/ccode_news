@@ -1,11 +1,160 @@
 # Claude Code News
 
 > Automatisch kuratierte Zusammenfassung der neuesten Claude Code Änderungen.
-> Letzte Aktualisierung: 2026-12-14 12:00 UTC (**Crawl 14.12. 12:00 UTC: keine neue Version, keine neuen Einträge.** npm `next` **2.1.346**, `latest` **2.1.346**, `stable` **2.1.332** (`time.modified` unverändert 12.12. 01:24 UTC); neuestes GitHub-Release weiter `v2.1.346`, die Bodies der zehn abgerufenen Releases unverändert; `v2.1.347`–`v2.1.350` HTTP 404. `CHANGELOG.md` (1 624 041 Bytes), **Platform** (`overview.md`, 168 373 Bytes), **What's New** (15 305 Bytes; `2026-w49`–`w51` HTTP 404), die Doku-Seiten `mcp` (190 429 Bytes) und `code-mode` (36 954 Bytes), der RSS-Feed und die Announcements-Slugs byte-gleich zum Crawl 14.12. 06:00 UTC. Neue Einträge: 0. — Vorheriger Crawl **Crawl 14.12. 06:00 UTC: keine neue Version, keine neuen Einträge.** npm `next` **2.1.346**, `latest` **2.1.346**, `stable` **2.1.332** (`time.modified` unverändert 12.12. 01:24 UTC); neuestes GitHub-Release weiter `v2.1.346`, die Bodies der zehn abgerufenen Releases unverändert; `v2.1.347`–`v2.1.358` HTTP 404. `CHANGELOG.md` (1 624 041 Bytes), **Platform** (`overview.md`, 168 373 Bytes), **What's New** (15 305 Bytes; `2026-w49`–`w51` HTTP 404), die Doku-Seiten `mcp` (190 429 Bytes) und `code-mode` (36 954 Bytes), der RSS-Feed und die Announcements-Slugs byte-gleich zum Crawl 13.12. 18:00 UTC. Neue Einträge: 0. — Vorheriger Crawl **Crawl 13.12. 18:00 UTC: keine neue Version, keine neuen Einträge.** npm `next` **2.1.346**, `latest` **2.1.346**, `stable` **2.1.332** (`time.modified` unverändert 12.12. 01:24 UTC); neuestes GitHub-Release weiter `v2.1.346`, die Bodies der zehn abgerufenen Releases unverändert; `v2.1.347`–`v2.1.356` HTTP 404. `CHANGELOG.md` (1 624 041 Bytes), **Platform** (`overview.md`, 168 373 Bytes), **What's New** (15 305 Bytes; `2026-w49`–`w51` HTTP 404), die Doku-Seiten `mcp` (190 429 Bytes) und `code-mode` (36 954 Bytes), der RSS-Feed und die Announcements-Slugs byte-gleich zum Crawl 13.12. 12:00 UTC. Neue Einträge: 0. — Vorheriger Crawl **Crawl 13.12. 12:00 UTC: keine neue Version, keine neuen Einträge.** npm `next` **2.1.346**, `latest` **2.1.346**, `stable` **2.1.332** (`time.modified` unverändert 12.12. 01:24 UTC); neuestes GitHub-Release weiter `v2.1.346`, die Bodies der zehn abgerufenen Releases unverändert; `v2.1.347`–`v2.1.354` HTTP 404. `CHANGELOG.md` (1 624 041 Bytes), **Platform** (`overview.md`, 168 373 Bytes), **What's New** (15 305 Bytes; `2026-w49`–`w51` HTTP 404), die Doku-Seiten `mcp` (190 429 Bytes) und `code-mode` (36 954 Bytes), der RSS-Feed und die Announcements-Slugs byte-gleich zum Crawl 13.12. 06:00 UTC. Neue Einträge: 0. — Vorheriger Crawl **Crawl 13.12. 06:00 UTC: keine neue Version, keine neuen Einträge.** npm `next` **2.1.346**, `latest` **2.1.346**, `stable` **2.1.332** (`time.modified` unverändert 12.12. 01:24 UTC); neuestes GitHub-Release weiter `v2.1.346`, die Bodies der zehn abgerufenen Releases unverändert; `v2.1.347`–`v2.1.353` HTTP 404. `CHANGELOG.md` (1 624 041 Bytes), **Platform** (`overview.md`, 168 373 Bytes), **What's New** (15 305 Bytes; `2026-w49`–`w51` HTTP 404), die Doku-Seiten `mcp` (190 429 Bytes) und `code-mode` (36 954 Bytes) sowie der RSS-Feed byte-gleich zum Crawl 12.12. 18:00 UTC. Announcements-Listing (611 607 Bytes) nur mit neuen Nonces, identische Slugs. Neue Einträge: 0. — Vorheriger Crawl **Crawl 12.12. 18:00 UTC: keine neue Version, keine neuen Einträge.** npm `next` **2.1.346**, `latest` **2.1.346**, `stable` **2.1.332** (`time.modified` unverändert 12.12. 01:24 UTC); neuestes GitHub-Release weiter `v2.1.346`, die Bodies der zehn abgerufenen Releases unverändert; `v2.1.347`–`v2.1.352` HTTP 404. `CHANGELOG.md` (1 624 041 Bytes), **Platform** (`overview.md`, 168 373 Bytes), **What's New** (15 305 Bytes; `2026-w49`–`w51` HTTP 404), die Doku-Seiten `mcp` (190 429 Bytes) und `code-mode` (36 954 Bytes) sowie der RSS-Feed byte-gleich zum Crawl 12.12. 12:00 UTC. Announcements-Listing (611 607 Bytes) nur mit neuen Nonces, identische 13 Slugs. Neue Einträge: 0. — Vorheriger Crawl **Crawl 12.12. 12:00 UTC: keine neue Version, keine neuen Einträge.** npm `next` **2.1.346**, `latest` **2.1.346**, `stable` **2.1.332** (`time.modified` unverändert 12.12. 01:24 UTC); neuestes GitHub-Release weiter `v2.1.346`, die Bodies der zehn abgerufenen Releases unverändert (nur Download-Zähler); `v2.1.347`–`v2.1.351` HTTP 404. `CHANGELOG.md` (1 624 041 Bytes), **Platform** (`overview.md`, 168 373 Bytes), **What's New** (15 305 Bytes; `2026-w49`, `w50` HTTP 404) und die Doku-Seiten `mcp` (190 429 Bytes) und `code-mode` (36 954 Bytes) byte-gleich zum Crawl 12.12. 06:00 UTC. Announcements-Listing mit identischen 13 Slugs, RSS-Feed byte-gleich. Nachabgleich: alle Backtick-Tokens aus 2.1.346 (83 Punkte) und 2.1.345 (105 Punkte) in der Datei gefunden, die zwölf jüngsten RSS-Beiträge alle erfasst. Neue Einträge: 0. — Ältere Crawl-Historie in den Git-Commits.)
+> Letzte Aktualisierung: 2026-12-15 06:00 UTC (**Crawl 15.12. 06:00 UTC: v2.1.347, 21 neue Einträge.** npm `next` **2.1.347**, `latest` **2.1.347**, `stable` **2.1.345**. Die 109 CHANGELOG-Punkte von v2.1.347 sind thematisch gebündelt; dazu zwei Platform-Einträge. Doku-Seite `mcp` geändert (Cloud-Provider), `code-mode` und What's New byte-gleich, `2026-w49`–`w51` HTTP 404. Neuer Announcements-Beitrag: Reseller-Programm. Die zwei Announcements vom 14.12. stammen aus dem Crawl 14.12. 18:00 UTC. — Vorheriger Crawl **Crawl 14.12. 12:00 UTC: keine neue Version, keine neuen Einträge.** npm `next` **2.1.346**, `latest` **2.1.346**, `stable` **2.1.332** (`time.modified` unverändert 12.12. 01:24 UTC); neuestes GitHub-Release weiter `v2.1.346`, die Bodies der zehn abgerufenen Releases unverändert; `v2.1.347`–`v2.1.350` HTTP 404. `CHANGELOG.md` (1 624 041 Bytes), **Platform** (`overview.md`, 168 373 Bytes), **What's New** (15 305 Bytes; `2026-w49`–`w51` HTTP 404), die Doku-Seiten `mcp` (190 429 Bytes) und `code-mode` (36 954 Bytes), der RSS-Feed und die Announcements-Slugs byte-gleich zum Crawl 14.12. 06:00 UTC. Neue Einträge: 0. — Vorheriger Crawl **Crawl 14.12. 06:00 UTC: keine neue Version, keine neuen Einträge.** npm `next` **2.1.346**, `latest` **2.1.346**, `stable` **2.1.332** (`time.modified` unverändert 12.12. 01:24 UTC); neuestes GitHub-Release weiter `v2.1.346`, die Bodies der zehn abgerufenen Releases unverändert; `v2.1.347`–`v2.1.358` HTTP 404. `CHANGELOG.md` (1 624 041 Bytes), **Platform** (`overview.md`, 168 373 Bytes), **What's New** (15 305 Bytes; `2026-w49`–`w51` HTTP 404), die Doku-Seiten `mcp` (190 429 Bytes) und `code-mode` (36 954 Bytes), der RSS-Feed und die Announcements-Slugs byte-gleich zum Crawl 13.12. 18:00 UTC. Neue Einträge: 0. — Vorheriger Crawl **Crawl 13.12. 18:00 UTC: keine neue Version, keine neuen Einträge.** npm `next` **2.1.346**, `latest` **2.1.346**, `stable` **2.1.332** (`time.modified` unverändert 12.12. 01:24 UTC); neuestes GitHub-Release weiter `v2.1.346`, die Bodies der zehn abgerufenen Releases unverändert; `v2.1.347`–`v2.1.356` HTTP 404. `CHANGELOG.md` (1 624 041 Bytes), **Platform** (`overview.md`, 168 373 Bytes), **What's New** (15 305 Bytes; `2026-w49`–`w51` HTTP 404), die Doku-Seiten `mcp` (190 429 Bytes) und `code-mode` (36 954 Bytes), der RSS-Feed und die Announcements-Slugs byte-gleich zum Crawl 13.12. 12:00 UTC. Neue Einträge: 0. — Vorheriger Crawl **Crawl 13.12. 12:00 UTC: keine neue Version, keine neuen Einträge.** npm `next` **2.1.346**, `latest` **2.1.346**, `stable` **2.1.332** (`time.modified` unverändert 12.12. 01:24 UTC); neuestes GitHub-Release weiter `v2.1.346`, die Bodies der zehn abgerufenen Releases unverändert; `v2.1.347`–`v2.1.354` HTTP 404. `CHANGELOG.md` (1 624 041 Bytes), **Platform** (`overview.md`, 168 373 Bytes), **What's New** (15 305 Bytes; `2026-w49`–`w51` HTTP 404), die Doku-Seiten `mcp` (190 429 Bytes) und `code-mode` (36 954 Bytes), der RSS-Feed und die Announcements-Slugs byte-gleich zum Crawl 13.12. 06:00 UTC. Neue Einträge: 0. — Vorheriger Crawl **Crawl 13.12. 06:00 UTC: keine neue Version, keine neuen Einträge.** npm `next` **2.1.346**, `latest` **2.1.346**, `stable` **2.1.332** (`time.modified` unverändert 12.12. 01:24 UTC); neuestes GitHub-Release weiter `v2.1.346`, die Bodies der zehn abgerufenen Releases unverändert; `v2.1.347`–`v2.1.353` HTTP 404. `CHANGELOG.md` (1 624 041 Bytes), **Platform** (`overview.md`, 168 373 Bytes), **What's New** (15 305 Bytes; `2026-w49`–`w51` HTTP 404), die Doku-Seiten `mcp` (190 429 Bytes) und `code-mode` (36 954 Bytes) sowie der RSS-Feed byte-gleich zum Crawl 12.12. 18:00 UTC. Announcements-Listing (611 607 Bytes) nur mit neuen Nonces, identische Slugs. Neue Einträge: 0. — Vorheriger Crawl **Crawl 12.12. 18:00 UTC: keine neue Version, keine neuen Einträge.** npm `next` **2.1.346**, `latest` **2.1.346**, `stable` **2.1.332** (`time.modified` unverändert 12.12. 01:24 UTC); neuestes GitHub-Release weiter `v2.1.346`, die Bodies der zehn abgerufenen Releases unverändert; `v2.1.347`–`v2.1.352` HTTP 404. `CHANGELOG.md` (1 624 041 Bytes), **Platform** (`overview.md`, 168 373 Bytes), **What's New** (15 305 Bytes; `2026-w49`–`w51` HTTP 404), die Doku-Seiten `mcp` (190 429 Bytes) und `code-mode` (36 954 Bytes) sowie der RSS-Feed byte-gleich zum Crawl 12.12. 12:00 UTC. Announcements-Listing (611 607 Bytes) nur mit neuen Nonces, identische 13 Slugs. Neue Einträge: 0.)
 
 ---
 
 ## Neueste Änderungen
+
+### Woche 51 (14. Dezember 2026) — v2.1.347: `/eval-builder`, Nachfrage bei Auto-Mode-Blockaden, `rm`-Schutz für Home und Systemordner, Firmen-Login per Gerätemanagement, fünf Breaking Changes; Platform: Plugins API ohne Beta-Header
+
+#### ⚠ Breaking Changes in v2.1.347
+
+- **Was:** (1) **`CLAUDE_CONFIG_DIR`**: Ist die Variable gesetzt, werden Anweisungen aus `~/.claude` nicht mehr geladen. (2) **TLS**: Vertrauenswürdige Root- und Zwischenzertifikate werden abgelehnt, wenn sie nicht als Zertifizierungsstelle (CA) markiert oder auf einen anderen Zweck beschränkt sind. (3) **Bash-Allow-Regeln** wie `Bash(rm *)` oder `Bash(sed *)` gelten nicht mehr, wenn `xargs` den Befehl ausführt: Es wird nachgefragt, in `claude -p` abgelehnt. (4) **Agent SDK und Claude Code GitHub Actions**: Lesende Bash-Befehle mit Shell-Syntax (`$`, Klammern) brauchen die Erlaubnis der App oder eine `Bash`-Allow-Regel. (5) **Self-hosted Runner** mit `--nested-model-access` und server-verwalteten Settings: Ein darin gestartetes älteres Claude Code wird abgelehnt.
+- **Einsatz:** Zu (1) `@~/.claude/CLAUDE.md` in die `CLAUDE.md` des Config-Ordners aufnehmen und dessen `rules` auf `~/.claude/rules` verlinken. Zu (2) Zertifikate neu ausstellen, alte Kopien entfernen. Zu (3) und (4) Allow-Regeln und CI-Workflows prüfen. Zu (5) das innere Claude Code aktualisieren oder die Option abschalten.
+- **Mehrwert:** Vor dem Update prüfen: Besonders CI-Läufe und Umgebungen mit eigener Firmen-CA können sonst unerwartet scheitern.
+- **Version:** v2.1.347
+
+#### `/eval-builder`: `/code-review` an eigenen Pull Requests testen (Beta)
+
+- **Was:** Testet `/code-review` an vergangenen Pull Requests und zeigt, ob eine Änderung an der `REVIEW.md` etwas bringt. Beta für bezahlte Claude-Pläne.
+- **Einsatz:** `/eval-builder`
+- **Mehrwert:** Review-Regeln lassen sich messen, statt nach Gefühl angepasst zu werden.
+- **Version:** v2.1.347
+
+#### Auto Mode: Blockierte Aktion nachträglich erlauben
+
+- **Was:** Stoppt Claude, weil der Auto Mode eine Aktion blockiert hat, erscheint jetzt eine Nachfrage, sie doch zu erlauben. Außerdem berücksichtigt der Auto Mode nun Aussagen, die er bisher ignorierte: an laufende Subagenten, beim Ablehnen einer Nachfrage oder eines Plans im Terminal und hinter Gateways in Antworten auf Claudes Fragen. `WebFetch`-Allow-Regeln gelten auch für Seiten, die Claude über einen Subagenten liest.
+- **Einsatz:** Bei Terminal-Befehlen `ctrl+x y` (immer erlauben) oder `ctrl+x o` (einmal erlauben)
+- **Mehrwert:** Kein Neuformulieren des Auftrags mehr, wenn der Auto Mode zu streng war.
+- **Version:** v2.1.347
+
+#### `rm`-Schutz für Home-Ordner, Festplatte und Systemordner
+
+- **Was:** Unter macOS, Linux und WSL verweigert eine neue Prüfung das Löschen des Home-Ordners, der ganzen Platte oder eines Systemordners der obersten Ebene per `rm`, auch aus einem Skript heraus. Sie gilt nicht auf Self-hosted Runnern oder mit temporärem Config-Ordner. Claudes `PATH` wurde dafür geändert.
+- **Einsatz:** Automatisch aktiv. Baut Bazel 8 oder älter ständig neu, `--action_env=PATH=<PATH>` und `--host_action_env=PATH=<PATH>` in dessen Konfiguration setzen.
+- **Mehrwert:** Fängt den schlimmsten Fehlgriff ab, auch wenn er in einem Skript versteckt ist.
+- **Version:** v2.1.347
+
+#### Firmen-Login über Gerätemanagement, ohne `apiKeyHelper`
+
+- **Was:** Mitarbeitende melden sich über den Identity Provider des Unternehmens an; ein `apiKeyHelper`-Skript entfällt. Neu ist auch eine Warnung in den letzten 7 Tagen, bevor ein Enterprise-Login der Admin Console abläuft (beim Start, in `claude -p` auf stderr, als Datum in `claude auth status`).
+- **Einsatz:** `inferenceIdpOidc` und `ANTHROPIC_BASE_URL` in den Managed Settings setzen
+- **Mehrwert:** Zentraler Rollout ohne selbst gepflegte Key-Skripte.
+- **Version:** v2.1.347
+
+#### MCP-Skills (Beta) auf Bedrock, Vertex, Foundry und weiteren Clouds
+
+- **Was:** Skills von MCP-Servern funktionieren nun auch bei Cloud-Providern, allerdings nicht in `claude -p`. Laut Doku bleiben sie aus, wenn die Verbindung über ein Claude Apps Gateway, einen Proxy oder ein LLM-Gateway läuft. Anthropic scannt diese Skills nicht und prüft dort auch keine Compliance-Einstellungen (HIPAA, ZDR).
+- **Einsatz:** Admin setzt `disableDirectMcpSkills` auf `false` in den Managed Settings
+- **Mehrwert:** Teams auf Cloud-Providern können Server-Skills nutzen; die Vertrauensprüfung der Server liegt beim Admin.
+- **Version:** v2.1.347
+
+#### MCP: Tasks an mehr Stellen, zuverlässigere Tool-Listen und Logins
+
+- **Was:** MCP-Tasks (lang laufende Tool-Aufrufe) gehen jetzt in Forks, in Subagenten in VS Code und Claude Desktop sowie in beiden Apps auf Bedrock, Vertex und Foundry. Behoben: fehlende oder veraltete Tools für eine ganze Session, wenn die erste Liste eines HTTP-Servers abbricht oder sich beim Laden ändert; Abmeldung durch „Re-authenticate“ in `/mcp`; verlorene Channel-Nachrichten (`--channels`) vor dem Laden der Tool-Liste. `/logout` und `claude auth logout` widerrufen kürzlich genutzte MCP-Logins, wo möglich, und nennen die nicht widerrufbaren. Manche Server melden dabei auch andere Rechner ab.
+- **Einsatz:** Automatisch aktiv; Tasks abschalten mit `CLAUDE_CODE_DISABLE_MCP_TASKS=1`. Altes Token widerrufen: in `/mcp` zuerst „Clear authentication“.
+- **Mehrwert:** Weniger Sessions mit stillschweigend fehlenden Tools und sauberere Abmeldung.
+- **Version:** v2.1.347
+
+#### `/desktop` mit API-Key, Remote Control mit Startnachricht, Kontowechsel-Nachfrage
+
+- **Was:** `/desktop` und `claude --desktop` gibt es auch bei Anmeldung per API-Key oder Console-Konto; `/desktop` fragt vor dem Kopieren der Session. `/remote-control <nachricht>` schaltet Remote Control ein und schickt die Nachricht an Claude (bisher: Session-Name). In VS Code und Hintergrund-Sessions wird nachgefragt, bevor ein Gespräch unter einem anderen Konto oder einer anderen Organisation weiterläuft (schrittweiser Rollout). `claude remote-control --only-plugins claude-science`: root kann es mit `--dangerously-skip-sandbox` nutzen, es fragt bei vorhandenem Job-Scheduler nach GPUs, und die meisten Updates lösen keine Nachfrage mehr aus. Behoben: Nachrichten liefen trotz rechtzeitigem Stop, und Sessions wirkten untätig, während eine Auto-Mode-Nachfrage wartete.
+- **Einsatz:** `/desktop`, `/remote-control <nachricht>`, `/remote-control off`; Session benennen mit `/rename`
+- **Mehrwert:** Nahtloser Wechsel zwischen Terminal, Desktop und Handy, ohne versehentlich im falschen Konto weiterzuarbeiten.
+- **Version:** v2.1.347
+
+#### `/code-review` und Plan Mode angepasst
+
+- **Was:** Ohne Ziel prüft `/code-review` bei Graphite- oder git-town-Stacks nur den aktuellen Branch. Befunde zu Sicherheit oder `REVIEW.md` sind beschriftet; das Label „Important“ entfällt, denn jeder Befund ohne Label ist wichtig. Der Plan Mode fragt bei unklaren Wünschen öfter nach und verschwendet in `claude -p` keine Turns mehr mit der Suche nach einem fehlenden Tool. Esc beim Start von `/ultrareview` bricht nun wirklich ab oder meldet, dass es nicht ging (zuvor konnte der Lauf trotzdem Kosten verursachen).
+- **Einsatz:** Ganzer Stack: `/code-review origin/main...HEAD plus uncommitted changes`
+- **Mehrwert:** Reviews bleiben auf die eigene Änderung begrenzt, und Pläne treffen eher das Gemeinte.
+- **Version:** v2.1.347
+
+#### Skills und Commands: `$20` bleibt `$20`
+
+- **Was:** Preise wie `$20` werden nicht mehr durch Argumente überschrieben: `$N` ist nur noch einstellig. Ein `$N` nach ein oder zwei Großbuchstaben (`ID$1`) bleibt ebenfalls unverändert.
+- **Einsatz:** Für spätere Argumente `$ARGUMENTS[10]`, statt `ID$1` jetzt `$ARGUMENTS[1]` verwenden
+- **Mehrwert:** Keine verfälschten Beträge; eigene Commands mit zweistelligen Argumenten müssen angepasst werden.
+- **Version:** v2.1.347
+
+#### Sessions, Kompaktierung, Memory und Dateien: Fixes gegen Datenverlust
+
+- **Was:** Nach `/compact` wird Claude nicht mehr angewiesen, ohne Rückfrage die letzte Aufgabe fortzusetzen. `claude --continue` in einem Worktree öffnet keine alte Kopie eines Desktop-Gesprächs mehr; `/resume` listet gestoppte Hintergrundgespräche nicht doppelt und nutzt keine alte `CLAUDE.md`. `/rewind` beendet Agenten aus entfernten Nachrichten und meldet Dateien ohne brauchbares Backup; `--rewind-files` endet mit Status 1, wenn nichts wiederhergestellt wurde. Claude überschreibt keine ungelesenen Memories oder fremde Zeilen in `MEMORY.md` und trifft in Jupyter-Notebooks ohne Zell-IDs die richtigen Zellen. `claude purge` nennt korrekt, was erhalten bleibt. Von Connectors und aus dem Web gespeicherte Dateien sind (mit Claude-Login) unter macOS/Linux nur für den eigenen Nutzer lesbar und unter macOS/Windows als heruntergeladen markiert.
+- **Einsatz:** Automatisch aktiv
+- **Mehrwert:** Parallele Sessions und Rücksprünge zerstören keine Arbeit mehr.
+- **Version:** v2.1.347
+
+#### Subagenten: Stoppen, Berichte und Bilder
+
+- **Was:** Gestoppte Subagenten starten nicht mehr durch verspätete Nachrichten aus der Claude-App neu; „Send now“ verschiebt sie in den Hintergrund, statt sie zu beenden. Sie dürfen wieder `.md`-Dateien schreiben, deren Name mit report, summary, findings oder analysis beginnt, und können Bilder öffnen, die während der Arbeit gesendet werden. Teammates in tmux-/iTerm2-Panes verlassen ihr Team nicht mehr durch `←`, `/background`, `/tui`, `/setup-bedrock` oder `/setup-vertex`.
+- **Einsatz:** Automatisch aktiv
+- **Mehrwert:** Berichts-Workflows mit Subagenten funktionieren ohne Umwege über andere Dateinamen.
+- **Version:** v2.1.347
+
+#### Plugins, Hooks und Mods
+
+- **Was:** Plugins aus den eigenen `enabledPlugins` laden auch, wenn sie noch nicht lokal liegen; claude.ai-Plugins laden auch in kurzen `claude -p`-Läufen. Bleiben beim Entfernen eines Marketplace oder bei `claude plugin prune` Optionen oder Secrets zurück, erscheint eine Warnung. Sessions mit `--plugin-dir`, `--mcp-config` oder `--agents` werden nach Entfernen von `disableSideloadFlags` wieder zugelassen. `SessionStart`-Hooks duplizieren keine Zeilen in `CLAUDE_ENV_FILE` mehr (konnte jeden Bash-Befehl scheitern lassen), und ihre Meldungen erscheinen auch nach `/clear`; Klartext aus `mcp_tool`-Hooks erreicht Claude, `InstructionsLoaded`-Hooks laufen beim Start von `claude -p`. Riesige `watchPaths`-Ordner oder Keybinding-Dateien frieren die Eingabe nicht mehr ein. Git-Hooks laufen nach Worktree-Erstellung auch bei `core.hooksPath` mit `~`. Mods: vom Kompaktierungs-Hook entfernte Nachrichten kehren nicht zurück, Tool-Aufrufe mancher Drittmodelle gehen nicht verloren, Connectors verlangen keinen zweiten Login, Routinezeilen bleiben aus dem Transkript.
+- **Einsatz:** Automatisch aktiv
+- **Mehrwert:** Deutlich stabilere Automatisierung, vor allem in CI und langen Sessions mit Hooks.
+- **Version:** v2.1.347
+
+#### Cloud-Provider und Gateways: Effort ohne Cache-Verlust, klarere Fehler
+
+- **Was:** Auf Bedrock, Google Cloud und im Claude Apps Gateway behält ein Effort-Wechsel bei neueren Modellen den Prompt-Cache; `ultrathink` führt seinen Turn mit xhigh aus. Auf Bedrock, Vertex und Foundry sowie bei abgeschalteter Telemetrie öffnet Claude kurze @-erwähnte PDFs, liest bei langen die ersten 10 Seiten, findet bis zu 500 Dateien auf einmal und erfährt nach der Kompaktierung, welche Skills gekürzt wurden. Nach ungeklärten 400-Fehlern folgt ein Wiederholungsversuch, danach sind optionale API-Features bis `/clear` aus. Das Warten auf die erste Antwort endet nach 5 Minuten. Behoben: Turn-Fehler nach `/effort` oder Kompaktierung hinter Gateways und beim LiteLLM-Fallback, falscher `/login`-Hinweis bei 403 durch Firewall, Proxy oder Richtlinie, Verbindungsfehler bei Firmenzertifikaten mit IP-Beschränkung. Teammates in Panes senden `x-claude-code-request-class: subagent`.
+- **Einsatz:** Automatisch aktiv. Längeres Warten: `CLAUDE_STREAM_IDLE_TIMEOUT_MS` erhöhen. Lehnt ein Proxy den zusätzlichen Beta-Header ab: durchlassen oder `CLAUDE_CODE_DISABLE_EXPERIMENTAL_BETAS=1`.
+- **Mehrwert:** Niedrigere Kosten beim Effort-Wechsel und weniger Fehlersuche an der falschen Stelle.
+- **Version:** v2.1.347
+
+#### OpenTelemetry und Self-hosted Runner
+
+- **Was:** OTel-Exporte über HTTP werden bei nicht erreichbarem Collector wiederholt; Endpunkte dürfen IPv6-Adressen und `user:password@` enthalten. In `claude_code.llm_request`-Spans entfällt das `[1m]` in `gen_ai.request.model`; `gen_ai.response.id` ist nun die Message-ID und fehlt bei fehlgeschlagenen Requests. Runner: Secret-Rotation ohne Neustart, Log-Warnung und zwei `/metrics`-Gauges bei wenig Speicher (Linux), `connected` und `last_error` in `GET /healthz`. Ein Lesefehler in einer Session beendet nicht mehr den ganzen Runner.
+- **Einsatz:** Neues Secret in die Datei von `--environment-secret-file` schreiben; Dashboards auf die geänderten Span-Attribute prüfen
+- **Mehrwert:** Weniger Telemetrie-Lücken und Runner-Betrieb ohne Unterbrechung.
+- **Version:** v2.1.347
+
+#### Terminal, Barrierefreiheit und Plattformen: gesammelte Verbesserungen
+
+- **Was:** Claude kann eigene Artifacts über den Titel suchen. Enter beim Start nimmt nicht mehr versehentlich das Vollbild-Angebot an. `/cost` und Statuszeile melden nach Advisor-Aufrufen keinen falschen Cache-Miss; die rote Zeile „Auto-update failed“ verschwindet nach erfolgreicher Prüfung; fehlgeschlagene Befehle werden nicht mehr fälschlich auf knappe Inodes geschoben. Korrigiert sind Tab/Enter in Pfadlisten (`@./`), kopierter Text und Mausziele im Vollbild, abgeschnittene Namen in `/memory` und `/model`, das verdeckte „don't ask again“ bei Web Search sowie fehlende Schriften, Komponenten und Doku in `/design-sync`. Screenreader-Modus: Nachfragen in Hintergrund-Sessions sind bedienbar, Überschriften, Zitate und Vorschlagszahlen werden angesagt, VoiceOver liest fertige Antworten. macOS: Sandbox-Befehle starten auf Netz-/Cloud-Laufwerken mit Wildcard-`Read`-Deny-Regel wieder schnell (Regression aus 2.1.346). Linux: kein Absturz bei seccomp-Sperre von `personality`. Windows: kein Absturz mit Astrill VPN, Explorer-Fenster werden sichtbar, schnellerer Start auf Netzlaufwerken.
+- **Einsatz:** Automatisch aktiv
+- **Mehrwert:** Viele kleine Reibungspunkte weniger; der macOS-Fix lohnt für Nutzer von 2.1.346 das sofortige Update.
+- **Version:** v2.1.347
+
+#### VS Code: Breite einstellbar, ältere Nachrichten, weniger Textverlust
+
+- **Was:** Neu: Button „Show older messages“ für kompaktierte und sehr lange Sessions; in der neuen Oberfläche eine einstellbare Breite, ein Delete-Button im Verlauf und die Restminuten des Prompt-Cache. Verlauf, Sessionwechsel, Suche und `@`-Dateiliste sind dort schneller. Behoben: ungespeicherte Änderungen in @-erwähnten Dateien blieben unbemerkt, Rewind löschte ungespeicherten Text, Änderungen an vorgeschlagenen Diffs gingen verloren, Turns fehlten nach offenen Fragen, Terminalnutzung oder Kill Terminal, `/model` meldete ein falsches Modell, Subagenten verloren nach Fork/Rewind ihre Arbeit, der `@browser`-Tab war nicht nutzbar. Ebenfalls korrigiert: `@`-Vorschläge (Symlinks, große Ordner), Einrückung eingefügten Codes, zurückgesetzte Session-Namen, zu früh bereiter Mikrofon-Button, Nutzungsdaten trotz abgeschalteter VS-Code-Telemetrie, verschwindender Text unter offenen Nachfragen, fehlende Buttons in Cursors Seitenleiste und der wirkungslose Plan-Link.
+- **Einsatz:** Setting `claudeCode.transcriptWidth` (narrow, medium, wide)
+- **Mehrwert:** Wer in VS Code arbeitet, verliert weder ungespeicherten Code noch Gesprächsverlauf.
+- **Version:** v2.1.347
+
+#### Claude Code im Web und Remote Control
+
+- **Was:** Owner auf Team- und Enterprise-Plänen können persönliche Cloud-Umgebungen abschalten; neue Sessions starten dann nur in organisationsweit geteilten. „Download all“ lädt mehrere Dateien auf einmal. Behoben: unsichtbare MCP-Formular-/Link-Anfragen auf Self-hosted Runnern, nicht speicherbare Umgebungseinstellungen und geplante Aufgaben, die trotz offener Frage als abgeschlossen galten. Remote Control zeigt bei getrennter Terminal-Session, dass Nachrichten bis zur Wiederverbindung warten.
+- **Einsatz:** Owner-Einstellung der Organisation; sonst automatisch aktiv
+- **Mehrwert:** Mehr Kontrolle für Admins und ein ehrlicher Status bei Cloud-Läufen.
+- **Version:** v2.1.347
+
+#### Platform: Plugins API verlässt die Beta
+
+- **Was:** Die Plugins API braucht den Header `ce-plugins-2026-09-01` nicht mehr; ohne ihn ist ein gültiger `anthropic-version`-Header Pflicht. Dann stehen in `content_scan.reason` Unterstriche statt Bindestriche (`credential_exposure` statt `credential-exposure`). SDK- und `ant`-CLI-Versionen, die den Header senden, erhalten weiter Bindestriche.
+- **Einsatz:** Vor dem SDK-Upgrade Code prüfen, der diese Werte vergleicht
+- **Mehrwert:** Claude-Enterprise-Organisationen können Plugins inventarisieren, aus eigenen Pipelines veröffentlichen und Zugriffe steuern.
+- **Version:** Platform Release Notes vom 14.12.2026
+
+#### Platform: Nutzung und Kosten je claude.ai-Projekt und Projekt-Tag (Beta)
+
+- **Was:** Die Usage and Cost Analytics API schlüsselt Nutzung und Kosten nach claude.ai-Projekt und Projekt-Tag auf. Beta für Claude-Enterprise-Organisationen mit Zugriff auf Projekt-Tags.
+- **Einsatz:** Doku: `platform.claude.com/docs/en/manage-claude/usage-cost-analytics-api/projects-and-project-tags`
+- **Mehrwert:** Kosten lassen sich Projekten oder Kostenstellen zuordnen.
+- **Version:** Platform Release Notes (Abschnitt „December 10, 2026“, nachgetragen)
+
+#### Announcement: Reseller-Programm im Claude Partner Network
+
+- **Was:** Autorisierte Partner können Claude direkt an ihre Kunden verkaufen. Start in Japan (Classmethod, KDDI iret, NEC, Nomura Research Institute, Serverworks) und Korea (Samsung SDS, LG CNS, Megazone Cloud, SK AX). Partner werden zertifiziert und leisten technischen Support; auch Claude auf Amazon Bedrock darf weiterverkauft werden.
+- **Einsatz:** Beitrag: `claude.com/resources/articles/introducing-reseller-program`. Der Direktbezug bleibt möglich.
+- **Mehrwert:** Unternehmen in diesen Ländern kaufen über bestehende Verträge, in Landessprache und -währung. Kein Claude-Code-Feature.
+- **Version:** Kein Claude-Code-Release (Beitrag vom 14.12.2026)
 
 ### Woche 51 (14. Dezember 2026) — Announcements: Auto-Modell-Router für Claude Enterprise (Beta), eigene Home-Screen-Widgets mit Claude bauen (Beta)
 
