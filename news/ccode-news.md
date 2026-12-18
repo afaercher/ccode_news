@@ -1,11 +1,267 @@
 # Claude Code News
 
 > Automatisch kuratierte Zusammenfassung der neuesten Claude Code Änderungen.
-> Letzte Aktualisierung: 2026-12-17 18:00 UTC (**Crawl 17.12. 18:00 UTC: keine neue veröffentlichte Version, 10 neue Einträge aus Announcements und Produkt-Changelog.** npm `next` **2.1.352** (seit 17.12. 15:32 UTC, noch ohne CHANGELOG-Eintrag und GitHub-Release), `latest` **2.1.351**, `stable` **2.1.345**; neuestes GitHub-Release weiter `v2.1.351`, die Bodies der zehn abgerufenen Releases unverändert; `v2.1.352`–`v2.1.354` HTTP 404. `CHANGELOG.md` (1 669 036 Bytes), **Platform** (`overview.md`, 175 656 Bytes), **What's New** (15 305 Bytes; `2026-w49`–`w51` HTTP 404) und die Doku-Seiten `mcp` (194 767 Bytes) und `code-mode` (37 062 Bytes) byte-gleich zum Crawl 17.12. 12:00 UTC. Zwei neue Beiträge vom 17.12.; der RSS-Feed führt sie noch nicht. Erstmals ausgewertet: das Produkt-Changelog `claude.com/changelog`; sieben dort genannte Neuerungen vom 24.11. bis 16.12. fehlten hier und sind nachgetragen. — Vorheriger Crawl **Crawl 17.12. 12:00 UTC: keine neue Version, 3 neue Einträge aus der Doku zu v2.1.349.** npm `next` **2.1.351**, `latest` **2.1.351**, `stable` **2.1.345**; neuestes GitHub-Release weiter `v2.1.351`, die Bodies der zehn abgerufenen Releases unverändert; `v2.1.352`–`v2.1.354` HTTP 404. `CHANGELOG.md` (1 669 036 Bytes), **Platform** (`overview.md`, 175 656 Bytes), **What's New** (15 305 Bytes; `2026-w49`–`w51` HTTP 404), die Doku-Seiten `mcp` (194 767 Bytes) und `code-mode` (37 062 Bytes) und die Announcements-Slugs unverändert zum Crawl 17.12. 06:00 UTC. Der RSS-Feed führt zusätzlich den schon erfassten J.-Crew-Beitrag vom 12.11. Nachabgleich: alle 87 CHANGELOG-Punkte von v2.1.349 sind erfasst; die drei neuen Einträge stehen nur in der Doku. — Vorheriger Crawl **Crawl 17.12. 06:00 UTC: v2.1.349 bis v2.1.351, 30 neue Einträge.** npm `next` **2.1.351**, `latest` **2.1.351**, `stable` **2.1.345**; `v2.1.352` HTTP 404. Die 87 CHANGELOG-Punkte von v2.1.349 (deckungsgleich mit dem GitHub-Release) sind thematisch gebündelt; v2.1.350 und v2.1.351 nennen nur allgemeine Fehlerbehebungen. Ältere CHANGELOG-Abschnitte und Release-Bodies unverändert. `CHANGELOG.md` 1 669 036 Bytes. **Platform** (`overview.md`, 175 656 Bytes): zwei neue Punkte, einer davon im Abschnitt vom 3.12. nachgetragen. **What's New** (15 305 Bytes) byte-gleich, `2026-w49`–`w51` HTTP 404. Geändert: Doku-Seiten `mcp` (194 767 Bytes) und `code-mode` (37 062 Bytes). Announcements-Slugs unverändert; der RSS-Feed führt jetzt auch die drei schon erfassten Beiträge vom 16.12. Neuer claude.dev-Beitrag: Best Practices. — Vorheriger Crawl **Crawl 16.12. 18:00 UTC: keine neue veröffentlichte Version, 9 neue Einträge.** npm `next` **2.1.349** (noch ohne CHANGELOG-Eintrag und GitHub-Release), `latest` **2.1.348**, `stable` **2.1.345**; neuestes GitHub-Release weiter `v2.1.348`, die Bodies der zehn abgerufenen Releases unverändert; `v2.1.349`–`v2.1.351` HTTP 404. `CHANGELOG.md` (1 655 719 Bytes) und **What's New** (15 305 Bytes; `2026-w49`–`w51` HTTP 404) byte-gleich zum Crawl 16.12. 12:00 UTC. **Platform** (`overview.md`, 174 714 Bytes): fünf neue Punkte im Abschnitt vom 16.12. Geändert: Doku-Seiten `mcp` (194 214 Bytes) und `code-mode` (36 938 Bytes). Drei neue Beiträge vom 16.12.: Anmelden mit Claude, Claude für Microsoft 365, Artifacts im Claude-Code-Team; der RSS-Feed führt sie noch nicht. — Vorheriger Crawl **Crawl 16.12. 12:00 UTC: keine neue Version, keine neuen Einträge.** npm `next` **2.1.348**, `latest` **2.1.348**, `stable` **2.1.345**; neuestes GitHub-Release weiter `v2.1.348`, die Bodies der zehn abgerufenen Releases unverändert; `v2.1.349`–`v2.1.351` HTTP 404. `CHANGELOG.md` (1 655 719 Bytes), **Platform** (`overview.md`, 172 691 Bytes), **What's New** (15 305 Bytes; `2026-w49`–`w51` HTTP 404), die Doku-Seiten `mcp` (194 457 Bytes) und `code-mode` (37 019 Bytes) und die Announcements-Slugs unverändert zum Crawl 16.12. 06:00 UTC. Der RSS-Feed führt jetzt auch den schon erfassten Beitrag zu Claude Science. Nachabgleich: alle 104 CHANGELOG-Punkte von v2.1.348 sind erfasst. Neue Einträge: 0. — Vorheriger Crawl **Crawl 16.12. 06:00 UTC: v2.1.348, 28 neue Einträge.** npm `next` **2.1.348**, `latest` **2.1.348**, `stable` **2.1.345**; `v2.1.349`–`v2.1.351` HTTP 404. Die 104 CHANGELOG-Punkte von v2.1.348 (deckungsgleich mit dem GitHub-Release) sind thematisch gebündelt; ältere CHANGELOG-Abschnitte und Release-Bodies unverändert. `CHANGELOG.md` 1 655 719 Bytes. **Platform** (`overview.md`, 172 691 Bytes): sieben neue Punkte vom 15. und 16.12. **What's New** (15 305 Bytes) byte-gleich, `2026-w49`–`w51` HTTP 404. Doku-Seite `mcp`: nur Klarstellungen, u. a. `*.localhost` als erlaubter OAuth-Token-Endpunkt; `code-mode` unverändert. Neuer Announcements-Beitrag: Claude Science. — Vorheriger Crawl **Crawl 15.12. 18:00 UTC: keine neue veröffentlichte Version, 3 neue Einträge.** npm `next` **2.1.348** (seit 15.12., noch ohne CHANGELOG-Eintrag und GitHub-Release), `latest` **2.1.347**, `stable` **2.1.345**; neuestes GitHub-Release weiter `v2.1.347`, die Bodies der zehn abgerufenen Releases unverändert; `v2.1.348`–`v2.1.351` HTTP 404. `CHANGELOG.md` (1 640 502 Bytes), **Platform** (`overview.md`, 169 413 Bytes) und **What's New** (15 305 Bytes; `2026-w49`–`w51` HTTP 404) byte-gleich zum Crawl 15.12. 12:00 UTC. Geändert: Doku-Seiten `mcp` (194 495 Bytes: MCP-Events, MCP-Skills in Cloud-Sessions) und `code-mode` (37 019 Bytes: Hinweis auf MCP-Events). Neuer Announcements-Beitrag: Salesforce in Claude; der RSS-Feed führt ihn noch nicht. — Ältere Crawl-Historie in den Git-Commits.)
+> Letzte Aktualisierung: 2026-12-18 06:00 UTC (**Crawl 18.12. 06:00 UTC: v2.1.352, 36 neue Einträge.** npm `latest` und `next` **2.1.352**, `stable` **2.1.345**; GitHub-Release `v2.1.352` (17.12. 18:35 UTC), `v2.1.353`–`v2.1.355` HTTP 404. Die 112 CHANGELOG-Punkte von v2.1.352 (deckungsgleich mit dem GitHub-Release) sind thematisch gebündelt; ältere CHANGELOG-Abschnitte und Release-Bodies unverändert. `CHANGELOG.md` 1 686 315 Bytes. **Platform** (`overview.md`, 176 676 Bytes): ein neuer Abschnitt vom 17.12. (EFS für eigene Kunden) und ein im Abschnitt vom 24.11. nachgetragener Punkt (Data-Controls-API). **What's New** (15 305 Bytes; `2026-w49`–`w51` HTTP 404) und die Doku-Seiten `mcp` (194 767 Bytes) und `code-mode` (37 062 Bytes) byte-gleich zum Crawl 17.12. 18:00 UTC. Der RSS-Feed führt jetzt die zwei schon erfassten Beiträge vom 17.12.; neu sind zwei Blogbeiträge vom 17.12. (Modell-Evals, T-Mobile). Produkt-Changelog: Claude Sheets allgemein verfügbar; nachgetragen MCP Tasks in Managed Agents (14.12.). — Vorheriger Crawl **Crawl 17.12. 18:00 UTC: keine neue veröffentlichte Version, 10 neue Einträge aus Announcements und Produkt-Changelog.** npm `next` **2.1.352** (seit 17.12. 15:32 UTC, noch ohne CHANGELOG-Eintrag und GitHub-Release), `latest` **2.1.351**, `stable` **2.1.345**; neuestes GitHub-Release weiter `v2.1.351`, die Bodies der zehn abgerufenen Releases unverändert; `v2.1.352`–`v2.1.354` HTTP 404. `CHANGELOG.md` (1 669 036 Bytes), **Platform** (`overview.md`, 175 656 Bytes), **What's New** (15 305 Bytes; `2026-w49`–`w51` HTTP 404) und die Doku-Seiten `mcp` (194 767 Bytes) und `code-mode` (37 062 Bytes) byte-gleich zum Crawl 17.12. 12:00 UTC. Zwei neue Beiträge vom 17.12.; der RSS-Feed führt sie noch nicht. Erstmals ausgewertet: das Produkt-Changelog `claude.com/changelog`; sieben dort genannte Neuerungen vom 24.11. bis 16.12. fehlten hier und sind nachgetragen. — Vorheriger Crawl **Crawl 17.12. 12:00 UTC: keine neue Version, 3 neue Einträge aus der Doku zu v2.1.349.** npm `next` **2.1.351**, `latest` **2.1.351**, `stable` **2.1.345**; neuestes GitHub-Release weiter `v2.1.351`, die Bodies der zehn abgerufenen Releases unverändert; `v2.1.352`–`v2.1.354` HTTP 404. `CHANGELOG.md` (1 669 036 Bytes), **Platform** (`overview.md`, 175 656 Bytes), **What's New** (15 305 Bytes; `2026-w49`–`w51` HTTP 404), die Doku-Seiten `mcp` (194 767 Bytes) und `code-mode` (37 062 Bytes) und die Announcements-Slugs unverändert zum Crawl 17.12. 06:00 UTC. Der RSS-Feed führt zusätzlich den schon erfassten J.-Crew-Beitrag vom 12.11. Nachabgleich: alle 87 CHANGELOG-Punkte von v2.1.349 sind erfasst; die drei neuen Einträge stehen nur in der Doku. — Vorheriger Crawl **Crawl 17.12. 06:00 UTC: v2.1.349 bis v2.1.351, 30 neue Einträge.** npm `next` **2.1.351**, `latest` **2.1.351**, `stable` **2.1.345**; `v2.1.352` HTTP 404. Die 87 CHANGELOG-Punkte von v2.1.349 (deckungsgleich mit dem GitHub-Release) sind thematisch gebündelt; v2.1.350 und v2.1.351 nennen nur allgemeine Fehlerbehebungen. Ältere CHANGELOG-Abschnitte und Release-Bodies unverändert. `CHANGELOG.md` 1 669 036 Bytes. **Platform** (`overview.md`, 175 656 Bytes): zwei neue Punkte, einer davon im Abschnitt vom 3.12. nachgetragen. **What's New** (15 305 Bytes) byte-gleich, `2026-w49`–`w51` HTTP 404. Geändert: Doku-Seiten `mcp` (194 767 Bytes) und `code-mode` (37 062 Bytes). Announcements-Slugs unverändert; der RSS-Feed führt jetzt auch die drei schon erfassten Beiträge vom 16.12. Neuer claude.dev-Beitrag: Best Practices. — Vorheriger Crawl **Crawl 16.12. 18:00 UTC: keine neue veröffentlichte Version, 9 neue Einträge.** npm `next` **2.1.349** (noch ohne CHANGELOG-Eintrag und GitHub-Release), `latest` **2.1.348**, `stable` **2.1.345**; neuestes GitHub-Release weiter `v2.1.348`, die Bodies der zehn abgerufenen Releases unverändert; `v2.1.349`–`v2.1.351` HTTP 404. `CHANGELOG.md` (1 655 719 Bytes) und **What's New** (15 305 Bytes; `2026-w49`–`w51` HTTP 404) byte-gleich zum Crawl 16.12. 12:00 UTC. **Platform** (`overview.md`, 174 714 Bytes): fünf neue Punkte im Abschnitt vom 16.12. Geändert: Doku-Seiten `mcp` (194 214 Bytes) und `code-mode` (36 938 Bytes). Drei neue Beiträge vom 16.12.: Anmelden mit Claude, Claude für Microsoft 365, Artifacts im Claude-Code-Team; der RSS-Feed führt sie noch nicht. — Vorheriger Crawl **Crawl 16.12. 12:00 UTC: keine neue Version, keine neuen Einträge.** npm `next` **2.1.348**, `latest` **2.1.348**, `stable` **2.1.345**; neuestes GitHub-Release weiter `v2.1.348`, die Bodies der zehn abgerufenen Releases unverändert; `v2.1.349`–`v2.1.351` HTTP 404. `CHANGELOG.md` (1 655 719 Bytes), **Platform** (`overview.md`, 172 691 Bytes), **What's New** (15 305 Bytes; `2026-w49`–`w51` HTTP 404), die Doku-Seiten `mcp` (194 457 Bytes) und `code-mode` (37 019 Bytes) und die Announcements-Slugs unverändert zum Crawl 16.12. 06:00 UTC. Der RSS-Feed führt jetzt auch den schon erfassten Beitrag zu Claude Science. Nachabgleich: alle 104 CHANGELOG-Punkte von v2.1.348 sind erfasst. Neue Einträge: 0. — Vorheriger Crawl **Crawl 16.12. 06:00 UTC: v2.1.348, 28 neue Einträge.** npm `next` **2.1.348**, `latest` **2.1.348**, `stable` **2.1.345**; `v2.1.349`–`v2.1.351` HTTP 404. Die 104 CHANGELOG-Punkte von v2.1.348 (deckungsgleich mit dem GitHub-Release) sind thematisch gebündelt; ältere CHANGELOG-Abschnitte und Release-Bodies unverändert. `CHANGELOG.md` 1 655 719 Bytes. **Platform** (`overview.md`, 172 691 Bytes): sieben neue Punkte vom 15. und 16.12. **What's New** (15 305 Bytes) byte-gleich, `2026-w49`–`w51` HTTP 404. Doku-Seite `mcp`: nur Klarstellungen, u. a. `*.localhost` als erlaubter OAuth-Token-Endpunkt; `code-mode` unverändert. Neuer Announcements-Beitrag: Claude Science. — Ältere Crawl-Historie in den Git-Commits.)
 
 ---
 
 ## Neueste Änderungen
+
+### Woche 51 (17. Dezember 2026) — v2.1.352: `/code-review --stack` für gestapelte Branches, Berechtigungsregeln für einzelne MCP-Parameter, `pluginRedirects`, `/diff` über mehrere Repositories, Fast Mode auf Google Cloud, neue Proxy-Pfade unter `/v1/messages/`, Ende der XAA-Anmeldung, Breaking Changes für Self-hosted Runner
+
+#### `/code-review --stack`: gestapelte Branches in einem Lauf prüfen
+
+- **Was:** `/code-review --stack` prüft einen Branch zusammen mit den Branches, auf denen er aufbaut. Die Funde werden nach Branch gruppiert. Mit `--comment` landet jeder Fund als Kommentar im Pull Request des Branches, zu dem er gehört. Außerdem sucht `/code-review` jetzt auch in `claude -p` und VS Code (Opus 5.5 und Fable, unterhalb von `max`) gezielt nach übersehenen Bugs und blendet Kleinkram aus.
+- **Einsatz:** `/code-review --stack`, optional `--comment`. Kleinere Funde und vorbestehende Bugs zeigen `--include-nits` bzw. `--include-pre-existing`.
+- **Mehrwert:** Wer mit gestapelten PRs arbeitet, braucht nicht mehr einen Review-Lauf pro Branch, und die Kommentare landen trotzdem im richtigen PR.
+- **Version:** v2.1.352
+
+#### Berechtigungsregeln für einen einzelnen MCP-Parameter
+
+- **Was:** `deny`- und `ask`-Regeln in Settings-Dateien können sich jetzt auf einen einzelnen Parameter eines MCP-Tools beziehen, inklusive Platzhalter.
+- **Einsatz:** z. B. `"deny": ["mcp__github__create_pull_request(repo:acme*)"]` in `.claude/settings.json`.
+- **Mehrwert:** Ein MCP-Tool muss nicht mehr ganz gesperrt oder ganz freigegeben werden; heikle Ziele (bestimmte Repos, Kanäle, Projekte) lassen sich gezielt abfragen oder verbieten.
+- **Version:** v2.1.352
+
+#### `pluginRedirects`: Nutzer auf eine geprüfte Plugin-Kopie umleiten
+
+- **Was:** Die neue Managed Setting `pluginRedirects` leitet Nutzer von einem Plugin auf eine geprüfte Kopie im firmeneigenen Marketplace um. Aktiviert-Status und nicht geheime Optionen bleiben erhalten.
+- **Einsatz:** In den Managed Settings der Organisation `pluginRedirects` setzen (Quelle → Kopie im eigenen Marketplace).
+- **Mehrwert:** Admins können ein öffentliches Plugin durch eine geprüfte Version ersetzen, ohne dass jeder Nutzer neu installieren und konfigurieren muss.
+- **Version:** v2.1.352
+
+#### `/diff` mit Tabs für mehrere Repositories
+
+- **Was:** `/diff` zeigt für jedes Repository der Session einen eigenen Tab, etwa für eines, das per `/add-dir` dazukam. Auch Sessions, die in einem Ordner mit mehreren Repositories starten, bekommen einen Diff.
+- **Einsatz:** `/diff` aufrufen und zwischen den Tabs wechseln.
+- **Mehrwert:** In Multi-Repo-Setups (Monorepo-Nachbarn, Frontend + Backend) sieht man alle Änderungen der Session an einer Stelle.
+- **Version:** v2.1.352
+
+#### Sandbox: lokale Ports freigeben, Proxy-Hinweis für Node
+
+- **Was:** (1) `sandbox.network.allowLocalPorts` erlaubt Befehlen in der macOS-Sandbox, bestimmte localhost-Ports zu erreichen. (2) Scheitern Nodes `fetch`/`https` in der Sandbox (macOS, Linux) an einem erlaubten Host, bekommt Claude den Hinweis, es mit `NODE_USE_ENV_PROXY=1` erneut zu versuchen; das automatische Freigeben in der Sandbox akzeptiert diese Variable. (3) `/sandbox exclude` wird nicht mehr abgelehnt, wenn `--settings` die Sandbox einschaltet.
+- **Einsatz:** In den Settings z. B. `"sandbox": {"network": {"allowLocalPorts": [5432, 3000]}}`.
+- **Mehrwert:** Tests gegen lokale Datenbanken oder Dev-Server laufen in der Sandbox, ohne sie ganz abzuschalten; Node-Skripte hinter dem Sandbox-Proxy scheitern seltener.
+- **Version:** v2.1.352
+
+#### Fast Mode auf Claude Models on Google Cloud
+
+- **Was:** `/fast` gibt es jetzt auch auf Claude Models on Google Cloud (Anthropic managed) für Opus 5.5 und das neueste Fable, nicht in Claude Desktop. Wird Fast Mode abgelehnt, läuft die Anfrage in normalem Tempo weiter.
+- **Einsatz:** `/fast` in der Session.
+- **Mehrwert:** Teams, die Claude über Google Cloud beziehen, bekommen schnellere Antworten wie auf der Claude API.
+- **Version:** v2.1.352
+
+#### OpenTelemetry: Namen von MCP-Tools, Skills und Plugins loggen
+
+- **Was:** `OTEL_LOG_TOOL_NAMES` schreibt die Namen von MCP-Tools, Skills und Plugins in die OpenTelemetry-Events für Tools, `skill_activated` und `plugin_loaded`, ohne die Tool-Eingaben.
+- **Einsatz:** `export OTEL_LOG_TOOL_NAMES=1` (zusätzlich zur bestehenden OTel-Konfiguration).
+- **Mehrwert:** Auswertungen, welche Tools und Skills tatsächlich genutzt werden, ohne Inhalte preiszugeben.
+- **Version:** v2.1.352
+
+#### `/claude-api` kennt Rust
+
+- **Was:** Der Skill `/claude-api` deckt jetzt Rust ab: In Rust-Projekten nutzt Claude das Anthropic SDK für Rust statt cURL vorzuschlagen.
+- **Einsatz:** Automatisch aktiv in Rust-Projekten; manuell per `/claude-api`.
+- **Mehrwert:** Passt zum neuen Rust SDK (Beta, siehe Platform-Eintrag vom 16.12.): idiomatischer Code statt handgebauter HTTP-Aufrufe.
+- **Version:** v2.1.352
+
+#### Mehr Warnungen beim Start und in `/doctor`
+
+- **Was:** Beginnt `CLAUDE_CONFIG_DIR` mit `~`, warnt Claude Code beim Start: Die Tilde wird nicht aufgelöst, jedes Projekt bekäme einen eigenen Config-Ordner. `/doctor` und `claude doctor` warnen, wenn der macOS-Dienst für Dateiüberwachung zu viel Speicher braucht oder die Shell auch ohne Startdateien langsam startet. `claude doctor` gibt nicht mehr nichts aus, wenn eine macOS-Sandbox den Schlüsselbund blockiert; `claude setup-token` bricht das Token in schmalen Terminals nicht mehr um.
+- **Einsatz:** Automatisch aktiv; `claude doctor` bei Problemen aufrufen.
+- **Mehrwert:** Fehlkonfigurationen, die sonst still zu verstreuten Einstellungen oder trägen Sessions führen, fallen sofort auf.
+- **Version:** v2.1.352
+
+#### Behobene Regressionen aus v2.1.333, v2.1.348 und v2.1.349
+
+- **Was:** (1) Claude in Chrome ersetzt nach `/compact` nicht mehr so oft eine halb ausgefüllte Seite, wenn man eine andere Website will (seit 2.1.349). (2) Liegt unter dem Home-Ordner ein Git-Repository, fragten Git-Befehle jedes Mal; die Rückfrage nennt jetzt einen Befehl, mit dem man dem Repository vertraut (seit 2.1.349). (3) Keine `builtin: not found`-Zeilen mehr, wenn `CLAUDE_CODE_SHELL` ein Wrapper ist, der ein schlichtes `sh` startet (seit 2.1.348). (4) Befehle mit Variablenzuweisung wie `X=1; ls` fragen früh in der Session nicht mehr kurz nach bzw. werden mit `-p` nicht mehr abgelehnt (seit 2.1.333).
+- **Einsatz:** Automatisch aktiv
+- **Mehrwert:** Wer seine Dotfiles im Home-Ordner per Git verwaltet oder eine Shell-Wrapper-Konfiguration nutzt, arbeitet wieder ohne Dauer-Rückfragen.
+- **Version:** v2.1.352
+
+#### Sessions verlieren keine Gespräche und Nachrichten mehr
+
+- **Was:** Mehrere Fehler, bei denen Inhalt verloren ging, sind behoben: Headless-, SDK- und Cloud-Sessions verloren beim Fortsetzen das frühere Gespräch (z. B. nach leerer Nachricht oder Hintergrund-Bericht); eine nach `/clear` gesendete Nachricht ging verloren; das Verschieben in den Hintergrund (`←`, `/background`, Exit-Dialog) verlor ein nie gespeichertes Gespräch, jetzt bleibt die Session offen und sagt warum; `claude --bg --resume <id>` verlor das Gespräch bei Neustart vor dem ersten Turn. `claude -p` lieferte manchmal nur das letzte Stück der Antwort oder gar nichts, wenn sie mit Thinking endete. `claude -p --input-format stream-json` scheitert nicht mehr mit „This model does not support assistant message prefill“, wenn auf eine Antwort eine Nutzernachricht mit leerem `content` folgt. Ein abgebrochener npm-Download ersetzt keine funktionierende Installation mehr.
+- **Einsatz:** Automatisch aktiv
+- **Mehrwert:** Skripte mit `claude -p` und Hintergrund-Sessions liefern verlässlich vollständige Ergebnisse.
+- **Version:** v2.1.352
+
+#### Esc nach Start eines Befehls gilt nicht mehr als Ablehnung
+
+- **Was:** Drückte man Esc, nachdem ein Befehl oder eine Bearbeitung schon begonnen hatte, erfuhr Claude, sie sei abgelehnt worden, und erledigte die Arbeit unter Umständen doppelt. Ebenso weigerte sich ein von Claude gestoppter Subagent weiterzumachen, weil er glaubte, der Nutzer habe abgelehnt. Behoben.
+- **Einsatz:** Automatisch aktiv
+- **Mehrwert:** Keine doppelten Dateiänderungen oder Befehle nach einem Abbruch.
+- **Version:** v2.1.352
+
+#### Sehr lange Sessions: kein „Prompt is too long" mehr, keine Gigabyte-Transkripte
+
+- **Was:** Eine einzige sehr lange Nachricht ließ auf Bedrock, Vertex, Foundry, Gateways und bei abgeschalteter Telemetrie jede weitere Nachricht mit „Prompt is too long" scheitern. Außerdem wuchsen Transkripte langer Sessions um Gigabytes, weil jede Kompaktierung eine weitere Liste aller Tool-Aufrufe speicherte; das Fortsetzen war entsprechend langsam.
+- **Einsatz:** Automatisch aktiv
+- **Mehrwert:** Lange Arbeitssessions bleiben benutzbar und belegen keinen Plattenplatz in Gigabyte-Größe.
+- **Version:** v2.1.352
+
+#### Worktrees und `claude purge` löschen nichts Fremdes mehr
+
+- **Was:** Das Entfernen eines Worktrees löschte unter Linux und WSL die Dateien eines darin eingehängten Laufwerks oder Ordners. `claude purge` löschte Sessions eines anderen Projekts mit ähnlichem Pfad (z. B. `my_app` beim Bereinigen von `my-app`); gemeinsam genutzter Memory wird weiterhin gelöscht.
+- **Einsatz:** Automatisch aktiv
+- **Mehrwert:** Schutz vor echtem Datenverlust, gerade bei Bind-Mounts in Worktrees.
+- **Version:** v2.1.352
+
+#### Anmeldung und Konten: kein Kontowechsel durch Claude Desktop
+
+- **Was:** Claude-Desktop-Sessions überschrieben das angemeldete Konto in `~/.claude.json`; eine Terminal- oder VS-Code-Session auf demselben Rechner konnte so auf ein anderes Konto oder eine andere Organisation wechseln. Weitere Fixes: kein Abmelden, wenn ein anderes Programm Claude Code startet und gleich wieder stoppt; mit claude.ai synchronisierte Skills und Plugins verschwinden nicht mehr; Konnektoren zeigen nach erneuter Anmeldung auf claude.ai keinen Anmeldebedarf mehr; verständlichere Meldungen bei abgelaufenem Login (auch wenn zusätzlich ein Console-Key oder ein `ant auth login`-Profil gespeichert ist), beendetem Abo und eigenem Ausgabenlimit.
+- **Einsatz:** Automatisch aktiv
+- **Mehrwert:** Wer Desktop-App und Terminal parallel nutzt, arbeitet nicht mehr versehentlich auf Rechnung der falschen Organisation.
+- **Version:** v2.1.352
+
+#### Gateways: neueste Modelle als Standard, automatischer Rückfall
+
+- **Was:** Sessions über ein Claude Apps Gateway nutzten standardmäßig Opus 4.7 und Sonnet 4.6 statt der neuesten Modelle des Gateways; `/model` zeigt jetzt die dort angebotenen Opus-, Sonnet- und Haiku-Versionen. Lehnt ein `ANTHROPIC_BASE_URL`-Gateway das neueste Modell ab, wechseln Default, `opus` und `sonnet` auf das vorherige statt jeden Turn scheitern zu lassen; `claude --agent` mit nicht verfügbarem `model: opus` geht ebenfalls auf ein älteres Modell zurück. Tool-Aufrufe hinter Gateways, die die Eingabe am Stück senden, und `CLAUDE_CODE_EXTRA_BODY` mit abgeschaltetem Thinking funktionieren wieder.
+- **Einsatz:** Automatisch aktiv. Wer auf einem älteren Modell bleiben will: `ANTHROPIC_DEFAULT_OPUS_MODEL` bzw. `ANTHROPIC_DEFAULT_SONNET_MODEL` setzen.
+- **Mehrwert:** Firmen-Gateways liefern ohne Handarbeit die aktuellen Modelle und brechen nicht mehr komplett, wenn ein Modell fehlt.
+- **Version:** v2.1.352
+
+#### Subagenten, Workflows und Teammates zuverlässiger
+
+- **Was:** Workflow-Agenten setzen nach einem Usage-Limit-Reset oder beim Fortsetzen dort fort, wo sie aufgehört haben, statt neu zu beginnen. Hintergrund-Subagenten in Desktop-App, VS Code, `claude -p` und SDK machen nach einem beendeten Befehl oder Monitor sofort weiter. Programme gestoppter Subagenten laufen nicht mehr weiter, ein gestoppter Teammate führt keine wartenden Tool-Aufrufe mehr aus, und Sessions zeigen nach beantworteter Frage nicht mehr „braucht Eingabe". Auf Bedrock, Vertex und Foundry liest die Sicherheitsprüfung des Auto Mode für Subagenten jetzt auch die letzten Nutzernachrichten.
+- **Einsatz:** Automatisch aktiv
+- **Mehrwert:** Lange Workflows verlieren nach einem Limit keinen Fortschritt mehr, und Multi-Agent-Setups hinterlassen keine Zombie-Prozesse.
+- **Version:** v2.1.352
+
+#### ⚠ Lange Befehle wandern in den Hintergrund, `PostToolUse` sieht leeres Ergebnis
+
+- **Was:** Auf Bedrock, Vertex, Foundry oder bei abgeschalteter Telemetrie werden Befehle, die älter als eine Minute sind, in den Hintergrund verschoben, sobald ein Subagent eine Nachricht hat (nicht in `claude -p` und nicht auf Self-hosted Runnern). `PostToolUse`-Hooks sehen für so verschobene Befehle einen leeren Erfolg ohne Ausgabe.
+- **Einsatz:** Hooks, die die Befehlsausgabe auswerten, darauf prüfen. Abschalten nur über `CLAUDE_CODE_DISABLE_BACKGROUND_TASKS=1`, das aber alle Hintergrund-Aufgaben abschaltet.
+- **Mehrwert:** Subagenten bleiben ansprechbar, statt auf lange Builds zu warten; wer Hooks auf Ausgaben baut, muss den Sonderfall kennen.
+- **Version:** v2.1.352
+
+#### Plan Mode, `/goal` und selbst geplante Wake-ups
+
+- **Was:** Wake-ups, die Claude für sich selbst plant, liefen oft als `/loop`, den niemand gestartet hatte. `/goal` hält Turn-Limits wie „oder stopp nach 20 Turns" jetzt genau ein. Plan Mode fragt nicht mehr nach Freigabe eines leeren Plans, behält ein in die Freigabe eingefügtes Bild, und ein mit „clear context" freigegebener Plan startet mit Arbeitsverzeichnis, Modell, Tools, Agenten und Skills. Der erste Turn nach `/goal`, einem `!`-Befehl oder einem MCP-Prompt bekommt die Plan-Mode-Anweisungen.
+- **Einsatz:** Automatisch aktiv
+- **Mehrwert:** Plan Mode und Zielvorgaben verhalten sich so, wie man sie eingestellt hat.
+- **Version:** v2.1.352
+
+#### Auto Mode und Sicherheit: rekursives Löschen strenger, Gründe sichtbar
+
+- **Was:** Auto Mode blockiert ein rekursives Löschen, das die Sicherheitsprüfung markiert, auch dann, wenn eine `ask`-Regel es abdeckt; die Rückfrage der Regel erscheint erst, wenn man einen erneuten Versuch erlaubt. Nach einem „Nein" zu einem gefährlichen `rm` oder zur Auto-Mode-Rückfrage sieht Claude jetzt, warum der Befehl markiert war (Opus 5.5 und neuer). Claude wiederholt keine Konnektor-Aktion mehr (z. B. eine E-Mail senden), wenn eine neue Nachricht sie unterbrach, und speichert keine Memories mehr in fortgesetzten Gesprächen mit `CLAUDE_CODE_DISABLE_AUTO_MEMORY` oder `--safe-mode`.
+- **Einsatz:** Automatisch aktiv
+- **Mehrwert:** Weniger Risiko durch Lösch-Befehle und doppelt ausgelöste Aktionen in externen Diensten.
+- **Version:** v2.1.352
+
+#### Managed Settings, Plugins und `/mcp`
+
+- **Was:** `/mcp` listet `.mcp.json`-Server eines Projekts, die auf Freigabe warten oder abgelehnt wurden, mit Hinweis, was zu tun ist. Behoben: Built-in-Tools wurden abgelehnt, wenn ein `PreToolUse`-Hook aus den Managed Settings per `updatedInput` ein unbekanntes Feld zurückgab; per Server-Managed-Settings aktivierte Plugins luden in VS Code und Desktop-App ohne MCP-Server, Skills und Agenten; ein server-verwaltetes `autoCompactWindow` wurde ignoriert, laufende Sessions folgen jetzt auch Änderungen; `/reload-plugins` startet einen gescheiterten lokalen MCP-Server neu. `claude plugin list --json` zeigt `${user_config.*}`-Platzhalter jetzt auch für `.mcpb`/`.dxt`-Server.
+- **Einsatz:** `/mcp` für den Überblick; sonst automatisch aktiv.
+- **Mehrwert:** Admins können sich darauf verlassen, dass zentrale Vorgaben in allen Oberflächen greifen.
+- **Version:** v2.1.352
+
+#### Terminal: Scrollback nach Kompaktierung, Akzente im `/`-Menü, tmux 3.7
+
+- **Was:** `/compact` und Auto-Kompaktierung löschen im klassischen Renderer nicht mehr die Nachrichten auf dem Bildschirm; sie bleiben im Scrollback (außer im Screenreader-Modus). Behoben: einfrierender Spinner im Vollbild (macOS, Linux), sich schließendes `/`-Menü bei Akzenten, japanischen, chinesischen, koreanischen oder kyrillischen Zeichen, fehlende Buchstaben nach Emoji und ständiges Neuzeichnen in tmux 3.7, Endlosschleife einer Fehlermeldung nach `source ~/.zshrc` mit mise, Grep auf macOS bei nur online gespeicherten Dateien. Das Einfügen von Text auf neuen macOS-Versionen beendet keine Session mehr. Die Scroll-Beschleunigung im Vollbild ist in Terminal.app, Ghostty und Rex standardmäßig aus.
+- **Einsatz:** Scroll-Beschleunigung wieder einschalten: `"wheelScrollAccelerationEnabled": true` in den Settings.
+- **Mehrwert:** Der Gesprächsverlauf bleibt nach Kompaktierungen lesbar, und internationale Eingaben funktionieren im Befehlsmenü.
+- **Version:** v2.1.352
+
+#### ⚠ Proxys: Modellanfragen auch unter `/v1/messages/`
+
+- **Was:** Pro-, Max- und Ultra-Sessions mit eigenen Zertifikaten oder TLS-Einstellungen senden einige Modellanfragen jetzt an Pfade unterhalb von `/v1/messages/`. **Frühestens ab 5. Januar 2027** gilt das für alle bezahlten Abos hinter einem Proxy oder mit eigener CA.
+- **Einsatz:** Proxy- und Firewall-Regeln auf das Präfix `/v1/messages` statt auf den exakten Pfad abstimmen — am besten jetzt.
+- **Mehrwert:** Verhindert, dass Claude Code in Firmennetzen mit TLS-Inspektion ab Januar plötzlich blockiert wird.
+- **Version:** v2.1.352
+
+#### ⚠ Experimentelle XAA-Anmeldung für MCP-Server entfernt
+
+- **Was:** Die experimentelle Anmeldung `CLAUDE_CODE_ENABLE_XAA` ist entfernt, samt `claude mcp xaa`, `--xaa`, `oauth.xaa` und `xaaIdp`. Diese MCP-Server nutzen jetzt die normale OAuth-Anmeldung.
+- **Einsatz:** Server in `/mcp` neu anmelden; XAA-Optionen aus Konfigurationen und Skripten entfernen.
+- **Mehrwert:** Ein Anmeldeweg weniger; wer XAA genutzt hat, muss aber aktiv umstellen.
+- **Version:** v2.1.352
+
+#### ⚠ Breaking Changes für Self-hosted Runner
+
+- **Was:** (1) Der Log-Text ändert sich: `may be severed` und `NOT reaching the child` entfallen; stattdessen `WARNING`-Zeilen mit `NOT delivered` oder `never acked`. (2) `EnterWorktree` lehnt mit Workspace-Trust ein Submodul oder ein Repository ab, mit dem die Session nicht gestartet ist. (3) Neue Log-Warnungen für ein defektes `managed-mcp.json`, ungültige Managed Settings, `mcpServers` in `settings.json` (wird dort ignoriert) und MCP-Server des Hosts, die scheitern oder eine Anmeldung brauchen.
+- **Einsatz:** Alerting auf die neuen Log-Zeilen umstellen; für zusätzliche Repositories `cd` nutzen oder `--add-dir <path>` im Wrapper ergänzen.
+- **Mehrwert:** Klarere Warnungen für Betreiber; ohne Anpassung schlagen bestehende Alerts aber nicht mehr an.
+- **Version:** v2.1.352
+
+#### Remote Control, Cloud-Sessions und MCP-Events
+
+- **Was:** Abos auf Events von MCP-Servern enden in Remote-Control-, VS-Code- und Desktop-Sessions nicht mehr nach 30 Minuten. Remote-Control-Nachrichten blieben bei geöffnetem `/remote-control`-Dialog unbeantwortet, Dateilinks öffneten nach einem Ordnerwechsel nicht; beides behoben. Cloud-Sessions starten nach Stop nicht mehr selbst einen Turn wegen einer wartenden Benachrichtigung. Die Ordner-Vertrauensfrage in `claude remote-control` und `claude ultrareview` ist jetzt ein Menü, das auf „Nein" steht. Das Artifact-Tool veröffentlicht Seiten und Dateien bis 32 MiB (vorher 23 MiB). Im Claude-Tab von Claude Desktop mit Drittanbietern kompaktiert Auto-Compact bei Sonnet 5.5 und Haiku 5.5 bei 500K statt 1M (per `autoCompactWindow` änderbar).
+- **Einsatz:** Automatisch aktiv
+- **Mehrwert:** Lang laufende Sessions mit MCP-Events bleiben abonniert, und ein vorschnelles Enter vertraut keinem fremden Ordner mehr.
+- **Version:** v2.1.352
+
+#### Windows: stabilere Transkripte, Glob/Grep in Unterordnern, schnellere Suche
+
+- **Was:** Der Gesprächsverlauf verliert keine Nachrichten mehr, wenn Virenscanner, Backup- oder Sync-Software die Transkript-Datei kurz sperren. Programme wie `tail`, `grep` und Dev-Server laufen nach dem Stoppen eines Monitors oder `npm run` nicht weiter. Glob und Grep finden Muster wie `src/*.ts` auch in Unterordnern des Arbeitsverzeichnisses. Zeilen verrutschen nach dem Öffnen einer Hintergrund-Session nicht mehr. Grep und Glob sind schneller, weil ein Suchprozess wiederverwendet wird.
+- **Einsatz:** Automatisch aktiv. Abschalten der Wiederverwendung: `USE_BUILTIN_RIPGREP=0` und `rg` im `PATH`.
+- **Mehrwert:** Spürbar zuverlässigeres Arbeiten auf Windows-Rechnern mit Firmen-Sicherheitssoftware.
+- **Version:** v2.1.352
+
+#### VS Code: Warnung vor Ablauf der Anmeldung, keine verlorenen Bearbeitungen
+
+- **Was:** In den letzten drei Tagen vor Ablauf der Anmeldung erscheint eine Warnung mit Link zum erneuten Anmelden. Behoben: „string not found" bei vorgeschlagenen Änderungen an Text mit Richtungszeichen (Hebräisch, Arabisch; seit 2.1.349); Session verlässt nach Neuladen nicht mehr den Manual-Modus; in liegengebliebene Tabs vorgeschlagener Änderungen Getipptes ging verloren (Tab ist jetzt schreibgeschützt); eigene Änderungen gingen beim Wechsel ins Terminal-Tab verloren; Prompts gingen beim Neuladen verloren; ein am Usage-Limit gestoppter Chat startet nicht mehr selbst; „toUpperCase is not a function" mit bestimmten Erweiterungen; falsche Warnungen nach minimiertem Remote-Fenster.
+- **Einsatz:** Automatisch aktiv
+- **Mehrwert:** Keine überraschende Abmeldung mitten in der Arbeit und keine verlorenen Änderungen in Diff-Tabs.
+- **Version:** v2.1.352
+
+#### Claude Code im Web: Warnung vor fehlendem Repo-Zugriff, GitHub-Schritt überspringen
+
+- **Was:** Beim Anlegen einer Cloud-Session warnt Claude, wenn das gewählte GitHub-Repository für das eigene GitHub-Konto womöglich nicht les- oder schreibbar ist. Manche Team- und Enterprise-Mitglieder können den GitHub-Schritt per „Skip for now" überspringen. Behoben: Bearbeiten, Rewind und Side-Chats in pausierten Cloud-Sessions starten die Session meist neu; unvollständige Klone werden nachgeholt; MCP-Eingabeformulare überleben ein Neuladen; Sessions, die auf einen Hintergrund-Build warten, wirken nicht mehr untätig. Geplante Aufgaben mit abgeschaltetem Modell laufen auf dem neuesten erlaubten Modell derselben Familie statt auf Opus.
+- **Einsatz:** Automatisch aktiv
+- **Mehrwert:** Weniger Cloud-Sessions, die erst nach getaner Arbeit am fehlenden Push-Recht scheitern.
+- **Version:** v2.1.352
+
+#### Claude Tag: `!effort` in Slack, Pfad-Muster in Access Bundles; Code Review startet zuverlässiger
+
+- **Was:** In Slack legt `!effort <stufe>` (z. B. `!effort xhigh`) fest, wie gründlich Claude im Thread arbeitet. Admins können in Access Bundles erlaubte Domains auf bestimmte Pfade einschränken. Code Review: Neue Pull Requests, deren Öffnungs-Benachrichtigung verloren ging, bekommen jetzt durch ein Label, einen Reviewer oder eine Bearbeitung kurz darauf doch noch ein Review.
+- **Einsatz:** In Slack: Claude erwähnen mit `!effort xhigh`; Pfad-Muster in den Access-Bundle-Einstellungen.
+- **Mehrwert:** Schwierige Thread-Aufgaben bekommen mehr Denkaufwand, und Domain-Freigaben lassen sich enger fassen.
+- **Version:** v2.1.352
+
+### Woche 51 (17. Dezember 2026) — Platform: Enterprise Frontier Safeguards für eigene Kunden (Beta), Nachtrag Data-Controls-API; Produkt-Changelog: Claude Sheets allgemein verfügbar, Nachtrag MCP Tasks in Managed Agents; Blog: wie sechs Teams neue Modelle bewerten, T-Mobile
+
+#### Platform: Enterprise Frontier Safeguards an eigene Kunden weitergeben (Beta)
+
+- **Was:** Freigegebene Unternehmen können Enterprise Frontier Safeguards (EFS) jetzt ihren eigenen berechtigten Kunden anbieten. Das Angebot ist in Beta; die Doku listet, auf welchen Plattformen es verfügbar ist.
+- **Einsatz:** Doku `platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms` („Offer Enterprise Frontier Safeguards to your customers").
+- **Mehrwert:** Plattform- und SaaS-Anbieter können ihren Kunden Frontier-Modelle mit denselben Schutzmechanismen (z. B. Zero Data Retention) durchreichen.
+- **Version:** Platform-Release-Notes 17.12.2026, keine CLI-Version
+
+#### Platform: Data-Controls-API für EFS auf Google Cloud (Beta, Nachtrag)
+
+- **Was:** Die Data-Controls-API (Beta) legt fest, welche Cloud-Storage-Buckets und Cloud-KMS-Schlüssel Enterprise Frontier Safeguards für ein Projekt auf Google Clouds Agent Platform nutzt. Das Setzen eines Schlüssels oder Buckets braucht Anthropics Freigabe.
+- **Einsatz:** Doku `enterprise-frontier-safeguards/setup-google-cloud-agent-platform#set-a-projects-keys-and-buckets`.
+- **Mehrwert:** Daten und Schlüssel bleiben in Ressourcen, die die eigene Organisation kontrolliert.
+- **Version:** Platform-Release-Notes, Abschnitt 24.11.2026 (am 17.12. nachgetragen), keine CLI-Version
+
+#### Claude Sheets allgemein verfügbar, auch im Free-Plan
+
+- **Was:** Claude Sheets (seit 10.11. in Beta) ist allgemein verfügbar und wird auf allen Plänen ausgerollt, auch Free. Neu: **Connected Sheets** füllen einen Tab aus einem Konnektor und aktualisieren ihn per Klick; **Dynamic Sheets** testen Szenarien per Schieberegler und führen jede Zahl auf ihre Formel zurück; Diagramme per Beschreibung direkt im Raster; geführte Touren durch große Tabellen. Claude Data liest Sheets; dazu Pivot-Tabellen, Filteransichten, mehr Funktionen und größere Tabellen.
+- **Einsatz:** Im Chat um einen Tracker, ein Budget oder ein Modell bitten. In Enterprise-Organisationen ohne eigene Einstellung schaltet sich Sheets am 6. Januar 2027 automatisch ein.
+- **Mehrwert:** Auswertungen aus Konnektor-Daten bleiben aktuell, ohne erneut zu exportieren. Enterprise-Admins sollten vor dem 6. Januar entscheiden, ob sie das wollen.
+- **Version:** Produkt-Changelog „Claude Sheets is now generally available" (17.12.2026), keine CLI-Version
+
+#### Claude Managed Agents: MCP Tasks laufen bis zu 24 Stunden im Hintergrund (Beta, Nachtrag)
+
+- **Was:** Ein MCP-Server kann einen Aufruf in Managed Agents als **MCP Task** ausführen: einen Hintergrund-Job von bis zu 24 Stunden, während der Agent weiterarbeitet und Nachrichten beantwortet. Das Ergebnis geht nach Abschluss an den Agenten zurück. Voraussetzung: Async Tools sind eingeschaltet, und der MCP-Server unterstützt die MCP-Tasks-Erweiterung und Protokollversion `2026-07-28`.
+- **Einsatz:** Beim Anlegen der Session `async_tools: {"type": "enabled"}` setzen. Beta auf Claude API, Claude Platform on AWS und Claude Models on Google Cloud (Anthropic managed). Laufzeit der Session wird abgerechnet, solange ein MCP Task läuft.
+- **Mehrwert:** Lange Jobs (Builds, Datenexporte, Analysen) blockieren den Agenten nicht mehr; die Kosten laufen aber über die gesamte Task-Dauer mit.
+- **Version:** Produkt-Changelog „MCP Tasks is now available in beta on Claude Managed Agents" (14.12.2026, nachgetragen), keine CLI-Version
+
+#### Best-Practice-Beitrag: Wie sechs Teams neue Modelle bewerten
+
+- **Was:** Optiver, Rogo, Deloitte, Walleye Capital, Factory und Box beschreiben, wie sie neue Modelle testen. Vier Regeln: Evals aus echter Arbeit bauen (Rogo: 928 Aufgaben, über 15 000 Bewertungskriterien von Finanzprofis), jede Effort-Stufe bei jedem neuen Modell neu testen, mehr als Bestanden/Durchgefallen messen (Dauer, Kosten, Konsistenz über wiederholte Läufe) und die Eval selbst prüfen. Beispiele: Opus 5.5 auf `medium` erreichte bei Optiver das Niveau von Opus 5 auf `xhigh` mit 53 % weniger Output-Tokens; Factory stellt erstmals auf `medium` als Standard um; Deloitte fand mit Opus 5.5 auf niedrigster Stufe 72 % bekannter Bugs gegenüber 56 % bei Opus 5 auf `high`.
+- **Einsatz:** Artikel `claude.com/blog/how-teams-evaluate-new-models` mit Checkliste für die nächste Modell-Eval. In Claude Code lassen sich Effort-Stufen per `/effort` vergleichen; für Code Review bietet sich `/eval-builder` an.
+- **Mehrwert:** Wer bisher pauschal auf `high`/`xhigh` arbeitet, kann mit einem kleinen eigenen Test oft Tokens und Wartezeit sparen.
+- **Version:** Kein Claude-Code-Release (Beitrag vom 17.12.2026)
+
+#### Kundenbericht: T-Mobile nutzt Claude Code für Wissensgraphen und Fehlersuche
+
+- **Was:** T-Mobile lässt Claude vor Codeänderungen einen Wissensgraphen eines Systems bauen, um Abhängigkeiten zu Nachbaranwendungen zu verstehen; das meiste geschieht in Claude Code im Terminal. Die interne Plattform NexCode erzeugt Code und Unit-Tests nach Firmenstandards (Bildschirm- und Analytics-Entwicklung dreimal schneller, doppelte Release-Frequenz der App). Das Analysesystem MIRA sucht Fehlerursachen in Logs und Code, schreibt Fixes und schickt sie dem zuständigen Entwickler zur Freigabe; bei API-Fehlern halbierte sich die Zeit bis zur Ursache.
+- **Einsatz:** Artikel `claude.com/blog/how-t-mobile-uses-claude`. Übertragbares Muster: vor großen Änderungen Claude erst eine System-Landkarte erstellen lassen.
+- **Mehrwert:** Praxisbeispiel, wie sich Claude Code in sehr großen, gewachsenen Systemlandschaften einsetzen lässt, mit menschlicher Freigabe vor jedem Fix.
+- **Version:** Kein Claude-Code-Release (Beitrag vom 17.12.2026)
 
 ### Woche 51 (17. Dezember 2026) — Announcements: Quick Write und Live-Übersetzung (Beta), Einstieg in den KI-nativen SDLC; Nachtrag aus dem Produkt-Changelog: Sprachgespräche mit Claude Code, `/buddy`, SSH-Sessions in Claude Desktop, MCP-Tunnels, Computer Use für Team und Enterprise, lokale Befehle aus Cloud-Sessions, Claude-Security-Plugin
 
