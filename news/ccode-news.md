@@ -1,11 +1,239 @@
 # Claude Code News
 
 > Automatisch kuratierte Zusammenfassung der neuesten Claude Code Änderungen.
-> Letzte Aktualisierung: 2026-12-29 06:00 UTC (**Crawl 29.12. 06:00 UTC: keine neue Version, 22 Nachträge aus den Release Notes von Claude Desktop.** npm `latest` und `next` **2.1.358**, `stable` **2.1.352**; neuestes GitHub-Release weiter `v2.1.358`, die Bodies der zehn abgerufenen Releases unverändert; `v2.1.359`–`v2.1.361` HTTP 404. `CHANGELOG.md` (1 732 602 Bytes), **Platform** (`overview.md`, 185 430 Bytes), **What's New** (15 305 Bytes; `2026-w49`–`w53` HTTP 404), die Doku-Seite `code-mode`, Announcements, `claude.dev`, das Produkt-Changelog samt RSS und die Release Notes von Claude Desktop inhaltlich unverändert zum Crawl 28.12. 18:00 UTC; auf der Doku-Seite `mcp` wurde nur die Anleitung zur Plugin-Installation gekürzt. Im Leerlauf wurden die Desktop-Versionen 2.7032.0, 2.2553.13 und 2.2553.1 abgeglichen. — Vorheriger Crawl **Crawl 28.12. 18:00 UTC: keine neue CLI-Version, 25 Einträge zu Claude Desktop 20.3155.1/20.3155.2.** npm `latest` und `next` **2.1.358**, `stable` **2.1.352**; neuestes GitHub-Release weiter `v2.1.358`, die Bodies der zehn abgerufenen Releases unverändert; `v2.1.359`–`v2.1.361` HTTP 404. `CHANGELOG.md` (1 732 602 Bytes), **Platform** (`overview.md`, 185 430 Bytes), **What's New** (15 305 Bytes; `2026-w49`–`w53` HTTP 404), Announcements, `claude.dev` und das Produkt-Changelog samt RSS inhaltlich unverändert zum Crawl 12:00 UTC; auf den Doku-Seiten `mcp` und `code-mode` änderte sich je nur ein Linkziel. Neu in den Release Notes von Claude Desktop: 20.3155.0 bis 20.3155.2 und 19.39161.8. — Vorheriger Crawl **Crawl 28.12. 12:00 UTC: keine neue Version, 22 Nachträge aus den Release Notes von Claude Desktop.** npm `latest` und `next` **2.1.358**, `stable` **2.1.352**; neuestes GitHub-Release weiter `v2.1.358`, die Bodies der zehn abgerufenen Releases unverändert; `v2.1.359`–`v2.1.361` HTTP 404. `CHANGELOG.md` (1 732 602 Bytes), **Platform** (`overview.md`, 185 430 Bytes), **What's New** (15 305 Bytes; `2026-w49`–`w53` HTTP 404), die Doku-Seiten `mcp` und `code-mode`, Announcements, `claude.dev`, das Produkt-Changelog samt RSS und die Release Notes von Claude Desktop inhaltlich unverändert zum Crawl 06:00 UTC. Im Leerlauf wurden die Desktop-Versionen 2.9939.4 und 2.9939.2 abgeglichen. — Vorheriger Crawl **Crawl 28.12. 06:00 UTC: keine neue Version, 23 Nachträge aus den Release Notes von Claude Desktop.** npm `latest` und `next` **2.1.358**, `stable` **2.1.352**; neuestes GitHub-Release weiter `v2.1.358`, die Bodies der zehn abgerufenen Releases unverändert; `v2.1.359`–`v2.1.361` HTTP 404. `CHANGELOG.md` (1 732 602 Bytes), **Platform** (`overview.md`, 185 430 Bytes), **What's New** (15 305 Bytes; `2026-w49`–`w53` HTTP 404), die Doku-Seite `code-mode`, Announcements, `claude.dev`, das Produkt-Changelog samt RSS und die Release Notes von Claude Desktop inhaltlich unverändert zum Crawl 27.12. 18:00 UTC; auf der Doku-Seite `mcp` wurde der Abschnitt zur OAuth-Anmeldung neu gegliedert. Im Leerlauf wurden die Desktop-Versionen 2.19675.0 und 2.16120.0 abgeglichen. — Vorheriger Crawl **Crawl 27.12. 18:00 UTC: keine neue Version, 19 Nachträge aus den Release Notes von Claude Desktop.** npm `latest` und `next` **2.1.358**, `stable` **2.1.352**; neuestes GitHub-Release weiter `v2.1.358`, die Bodies der zehn abgerufenen Releases unverändert; `v2.1.359`–`v2.1.361` HTTP 404. `CHANGELOG.md` (1 732 602 Bytes), **Platform** (`overview.md`, 185 430 Bytes), **What's New** (15 305 Bytes; `2026-w49`–`w52` HTTP 404), die Doku-Seiten `mcp` und `code-mode`, Announcements, `claude.dev`, das Produkt-Changelog samt RSS und die Release Notes von Claude Desktop inhaltlich unverändert zum Crawl 12:00 UTC. Im Leerlauf wurden die Desktop-Versionen 2.26454.0, 2.26454.2 (ohne sichtbare Änderungen) und 2.19675.1 abgeglichen. — Vorheriger Crawl **Crawl 27.12. 12:00 UTC: keine neue Version, 18 Nachträge aus den Release Notes von Claude Desktop.** npm `latest` und `next` **2.1.358**, `stable` **2.1.352**; neuestes GitHub-Release weiter `v2.1.358`, die Bodies der zehn abgerufenen Releases unverändert; `v2.1.359`–`v2.1.361` HTTP 404. `CHANGELOG.md` (1 732 602 Bytes), **Platform** (`overview.md`, 185 430 Bytes), **What's New** (15 305 Bytes; `2026-w49`–`w52` HTTP 404), die Doku-Seiten `mcp` und `code-mode`, Announcements, `claude.dev`, das Produkt-Changelog samt RSS und die Release Notes von Claude Desktop inhaltlich unverändert zum Crawl 06:00 UTC. Im Leerlauf wurden die Desktop-Versionen 2.31226.0 und 2.31226.1 abgeglichen. — Vorheriger Crawl **Crawl 27.12. 06:00 UTC: keine neue Version, 17 Nachträge aus den Release Notes von Claude Desktop.** npm `latest` und `next` **2.1.358**, `stable` **2.1.352**; neuestes GitHub-Release weiter `v2.1.358`, die Bodies der zehn abgerufenen Releases unverändert; `v2.1.359`–`v2.1.361` HTTP 404. `CHANGELOG.md` (1 732 602 Bytes), **Platform** (`overview.md`, 185 430 Bytes), **What's New** (15 305 Bytes; `2026-w49`–`w52` HTTP 404), die Doku-Seiten `mcp` und `code-mode`, Announcements, `claude.dev`, das Produkt-Changelog samt RSS und die Release Notes von Claude Desktop inhaltlich unverändert zum Crawl 26.12. 18:00 UTC. Im Leerlauf wurde die Desktop-Version 2.37337.1 abgeglichen. — Ältere Crawl-Historie in den Git-Commits.)
+> Letzte Aktualisierung: 2026-12-29 12:00 UTC (**Crawl 29.12. 12:00 UTC: keine neue Version, 32 Nachträge aus den Release Notes von Claude Desktop.** npm `latest` und `next` **2.1.358**, `stable` **2.1.352**; neuestes GitHub-Release weiter `v2.1.358`, die Bodies der zehn abgerufenen Releases unverändert; `v2.1.359`–`v2.1.361` HTTP 404. `CHANGELOG.md` (1 732 602 Bytes), **Platform** (`overview.md`, 185 430 Bytes), **What's New** (15 305 Bytes; `2026-w49`–`w53` HTTP 404), die Doku-Seiten `mcp` und `code-mode`, Announcements, `claude.dev`, das Produkt-Changelog samt RSS und die Release Notes von Claude Desktop inhaltlich unverändert zum Crawl 06:00 UTC. Im Leerlauf wurden die Desktop-Versionen 2.2553.0 und 2.110.0 abgeglichen. — Vorheriger Crawl **Crawl 29.12. 06:00 UTC: keine neue Version, 22 Nachträge aus den Release Notes von Claude Desktop.** npm `latest` und `next` **2.1.358**, `stable` **2.1.352**; neuestes GitHub-Release weiter `v2.1.358`, die Bodies der zehn abgerufenen Releases unverändert; `v2.1.359`–`v2.1.361` HTTP 404. `CHANGELOG.md` (1 732 602 Bytes), **Platform** (`overview.md`, 185 430 Bytes), **What's New** (15 305 Bytes; `2026-w49`–`w53` HTTP 404), die Doku-Seite `code-mode`, Announcements, `claude.dev`, das Produkt-Changelog samt RSS und die Release Notes von Claude Desktop inhaltlich unverändert zum Crawl 28.12. 18:00 UTC; auf der Doku-Seite `mcp` wurde nur die Anleitung zur Plugin-Installation gekürzt. Im Leerlauf wurden die Desktop-Versionen 2.7032.0, 2.2553.13 und 2.2553.1 abgeglichen. — Vorheriger Crawl **Crawl 28.12. 18:00 UTC: keine neue CLI-Version, 25 Einträge zu Claude Desktop 20.3155.1/20.3155.2.** npm `latest` und `next` **2.1.358**, `stable` **2.1.352**; neuestes GitHub-Release weiter `v2.1.358`, die Bodies der zehn abgerufenen Releases unverändert; `v2.1.359`–`v2.1.361` HTTP 404. `CHANGELOG.md` (1 732 602 Bytes), **Platform** (`overview.md`, 185 430 Bytes), **What's New** (15 305 Bytes; `2026-w49`–`w53` HTTP 404), Announcements, `claude.dev` und das Produkt-Changelog samt RSS inhaltlich unverändert zum Crawl 12:00 UTC; auf den Doku-Seiten `mcp` und `code-mode` änderte sich je nur ein Linkziel. Neu in den Release Notes von Claude Desktop: 20.3155.0 bis 20.3155.2 und 19.39161.8. — Vorheriger Crawl **Crawl 28.12. 12:00 UTC: keine neue Version, 22 Nachträge aus den Release Notes von Claude Desktop.** npm `latest` und `next` **2.1.358**, `stable` **2.1.352**; neuestes GitHub-Release weiter `v2.1.358`, die Bodies der zehn abgerufenen Releases unverändert; `v2.1.359`–`v2.1.361` HTTP 404. `CHANGELOG.md` (1 732 602 Bytes), **Platform** (`overview.md`, 185 430 Bytes), **What's New** (15 305 Bytes; `2026-w49`–`w53` HTTP 404), die Doku-Seiten `mcp` und `code-mode`, Announcements, `claude.dev`, das Produkt-Changelog samt RSS und die Release Notes von Claude Desktop inhaltlich unverändert zum Crawl 06:00 UTC. Im Leerlauf wurden die Desktop-Versionen 2.9939.4 und 2.9939.2 abgeglichen. — Vorheriger Crawl **Crawl 28.12. 06:00 UTC: keine neue Version, 23 Nachträge aus den Release Notes von Claude Desktop.** npm `latest` und `next` **2.1.358**, `stable` **2.1.352**; neuestes GitHub-Release weiter `v2.1.358`, die Bodies der zehn abgerufenen Releases unverändert; `v2.1.359`–`v2.1.361` HTTP 404. `CHANGELOG.md` (1 732 602 Bytes), **Platform** (`overview.md`, 185 430 Bytes), **What's New** (15 305 Bytes; `2026-w49`–`w53` HTTP 404), die Doku-Seite `code-mode`, Announcements, `claude.dev`, das Produkt-Changelog samt RSS und die Release Notes von Claude Desktop inhaltlich unverändert zum Crawl 27.12. 18:00 UTC; auf der Doku-Seite `mcp` wurde der Abschnitt zur OAuth-Anmeldung neu gegliedert. Im Leerlauf wurden die Desktop-Versionen 2.19675.0 und 2.16120.0 abgeglichen. — Vorheriger Crawl **Crawl 27.12. 18:00 UTC: keine neue Version, 19 Nachträge aus den Release Notes von Claude Desktop.** npm `latest` und `next` **2.1.358**, `stable` **2.1.352**; neuestes GitHub-Release weiter `v2.1.358`, die Bodies der zehn abgerufenen Releases unverändert; `v2.1.359`–`v2.1.361` HTTP 404. `CHANGELOG.md` (1 732 602 Bytes), **Platform** (`overview.md`, 185 430 Bytes), **What's New** (15 305 Bytes; `2026-w49`–`w52` HTTP 404), die Doku-Seiten `mcp` und `code-mode`, Announcements, `claude.dev`, das Produkt-Changelog samt RSS und die Release Notes von Claude Desktop inhaltlich unverändert zum Crawl 12:00 UTC. Im Leerlauf wurden die Desktop-Versionen 2.26454.0, 2.26454.2 (ohne sichtbare Änderungen) und 2.19675.1 abgeglichen. — Vorheriger Crawl **Crawl 27.12. 12:00 UTC: keine neue Version, 18 Nachträge aus den Release Notes von Claude Desktop.** npm `latest` und `next` **2.1.358**, `stable` **2.1.352**; neuestes GitHub-Release weiter `v2.1.358`, die Bodies der zehn abgerufenen Releases unverändert; `v2.1.359`–`v2.1.361` HTTP 404. `CHANGELOG.md` (1 732 602 Bytes), **Platform** (`overview.md`, 185 430 Bytes), **What's New** (15 305 Bytes; `2026-w49`–`w52` HTTP 404), die Doku-Seiten `mcp` und `code-mode`, Announcements, `claude.dev`, das Produkt-Changelog samt RSS und die Release Notes von Claude Desktop inhaltlich unverändert zum Crawl 06:00 UTC. Im Leerlauf wurden die Desktop-Versionen 2.31226.0 und 2.31226.1 abgeglichen. — Ältere Crawl-Historie in den Git-Commits.)
 
 ---
 
 ## Neueste Änderungen
+
+### Woche 53 (29. Dezember 2026, 12:00 UTC) — keine neue Version; Nachtrag Claude Desktop 2.2553.0 und 2.110.0 (17./15.09.): Dateien aus Cloud-Sessions, Plan Mode fragt wieder nach Freigaben, SSH-Sessions laufen im Hintergrund weiter, `allowedPluginMcpServers`, Modellkatalog, zentrale Effort-Vorgaben
+
+> Nachabgleich älterer Release Notes im Leerlauf. „Eigener Provider“ meint Deployments, die in den Release Notes unter „3P“ stehen.
+
+#### Claude Desktop: Dateien und Befehlsausgaben aus Cloud-Sessions direkt ansehen
+
+- **Was:** Datei-Links im Verlauf einer Cloud-Session öffnen sich in der App. Der Bereich „Files“ durchsucht die Dateien der Session, und „Background tasks“ zeigt die Ausgabe von Hintergrundbefehlen.
+- **Einsatz:** Im Code-Tab eine Cloud-Session öffnen und auf einen Datei-Link klicken.
+- **Mehrwert:** Ergebnisse aus der Cloud lassen sich prüfen, ohne den Branch auszuchecken.
+- **Version:** Claude Desktop 2.2553.0 (17.09.2026, enthält Claude Code 2.1.274)
+
+#### Claude Desktop: `!`-Befehle und „Run“ an Codeblöcken gehen nicht mehr verloren
+
+- **Was:** War das Terminal noch nicht bereit, verfielen `!`-Befehle und Klicks auf „Run“. Jetzt laufen sie binnen Sekunden und nutzen den ausgewählten Terminal-Tab, wenn er frei ist. Während Claude arbeitet, erscheinen sie als Terminalzeilen. Die Session bleibt danach nicht mehr als laufend markiert.
+- **Einsatz:** Automatisch aktiv
+- **Mehrwert:** Eigene Befehle neben der Arbeit von Claude funktionieren verlässlich.
+- **Version:** Claude Desktop 2.2553.0 (17.09.2026)
+
+#### ⚠ Claude Desktop: Plan Mode fragt wieder nach Freigaben
+
+- **Was:** War die Option „Bypass permissions“ eingeschaltet und lief die Session während eines Update-Downloads mit einer älteren mitgelieferten Claude-Code-Version, übersprang der Plan Mode die Freigabeabfragen.
+- **Einsatz:** Automatisch aktiv. App mindestens auf 2.2553.0 aktualisieren.
+- **Mehrwert:** Der Plan Mode hält sich auch während eines Updates an die Freigaben.
+- **Version:** Claude Desktop 2.2553.0 (17.09.2026)
+
+#### ⚠ Claude Desktop: Routinen ohne Konnektoren nutzen keine Konnektoren mehr
+
+- **Was:** Entfernte man beim Anlegen einer Routine alle Konnektoren, griff sie trotzdem auf sämtliche Konnektoren des Kontos zu.
+- **Einsatz:** Automatisch aktiv. Ältere Routinen, die ohne Konnektoren laufen sollen, einmal prüfen.
+- **Mehrwert:** Unbeaufsichtigte Läufe erreichen nur die Dienste, die man ihnen gibt.
+- **Version:** Claude Desktop 2.2553.0 (17.09.2026)
+
+#### Claude Desktop: Code-Sessions starten schneller und nehmen nach dem Ruhezustand wieder Nachrichten an
+
+- **Was:** (1) Neue Sessions brauchten teils Minuten, während der Worktree einer anderen Session aufgeräumt wurde. (2) In großen Repositories starteten Sessions langsam, auch mit `.worktreeinclude`, und Worktrees fehlten gelegentlich die lokalen Einstellungsdateien. (3) Nach einem Neustart der App oder dem Ruhezustand nahm eine Session manchmal keine Nachrichten mehr an.
+- **Einsatz:** Automatisch aktiv
+- **Mehrwert:** Weniger Wartezeit und keine Neustarts der App, um weiterzuarbeiten.
+- **Version:** Claude Desktop 2.2553.0 (17.09.2026)
+
+#### Claude Desktop: Anmeldung läuft nicht mehr mitten in der Session ab
+
+- **Was:** Nach einigen Stunden scheiterten Antworten mit „OAuth token has expired“. Das Token wird jetzt im Hintergrund erneuert. Ist wirklich eine neue Anmeldung nötig, fragt die App vor dem Senden und behält die Nachricht.
+- **Einsatz:** Automatisch aktiv
+- **Mehrwert:** Lange Sessions brechen nicht ab, und Eingaben bleiben erhalten.
+- **Version:** Claude Desktop 2.2553.0 (17.09.2026)
+
+#### Claude Desktop: Plugins bleiben eingeschaltet, Konnektor-Tools scheitern seltener
+
+- **Was:** (1) Wieder eingeschaltete Plugins schalteten sich manchmal selbst aus, oder neue Sessions starteten ohne ein als aktiv angezeigtes Plugin. (2) Plugins ab Platz 101 eines Marketplace ließen sich unter „Customize“ nicht öffnen. (3) Tools von Konnektoren und Erweiterungen brachen mit „expected nonoptional“ ab, wenn Claude einen optionalen Parameter mit Vorgabewert wegließ. (4) Manche Erweiterungen mit dem eingebauten Node.js endeten gleich nach dem Start mit „Server disconnected“.
+- **Einsatz:** Automatisch aktiv
+- **Mehrwert:** Plugins und Erweiterungen sind da, wenn eine Session sie braucht.
+- **Version:** Claude Desktop 2.2553.0 (17.09.2026)
+
+#### Claude Desktop: Sauberes Beenden bei Updates, Start auf Windows mit ARM, kürzere Liste „Pinned“
+
+- **Was:** (1) Ein Neustart für ein Update brach Code-Sessions und MCP-Server abrupt ab; jetzt werden sie wie beim normalen Beenden heruntergefahren. (2) Auf manchen Snapdragon-PCs mit der App aus dem Microsoft Store schloss sich die App und startete nicht mehr. (3) Die Liste „Pinned“ zeigt zuerst 20 Einträge und den Rest über „Show more“. (4) Read Aloud las nach dem Neuerzeugen oder Bearbeiten die alte Antwort weiter vor.
+- **Einsatz:** Automatisch aktiv
+- **Mehrwert:** Updates stören laufende Arbeit weniger.
+- **Version:** Claude Desktop 2.2553.0 (17.09.2026)
+
+#### Claude Desktop: Cowork findet Skill-Pfade und vorinstallierte Node.js-Pakete
+
+- **Was:** (1) Skills aus Plugins mit `${CLAUDE_PLUGIN_ROOT}` oder `${CLAUDE_SKILL_DIR}` führten Befehle manchmal mit leerem Pfad aus. (2) `require()` fand vorinstallierte Pakete wie `pptxgenjs`, `docx`, `pdf-lib` und `sharp` nicht. (3) Suche und Laden stürzten bei sehr langen Gesprächen ab. (4) Updates der Arbeitsumgebung meldeten „Not enough disk space“, obwohl der Platz reichte.
+- **Einsatz:** Automatisch aktiv
+- **Mehrwert:** Skills, die Dokumente erzeugen, laufen ohne Umwege.
+- **Version:** Claude Desktop 2.2553.0 (17.09.2026)
+
+#### ⚠ Claude Desktop: Gestapelte Freigaben rutschen nicht mehr unter den Mauszeiger
+
+- **Was:** Lagen in Cowork mehrere Freigabeabfragen übereinander, rückte die nächste direkt nach einer Antwort unter den Mauszeiger. Der nächste Klick konnte so die falsche Abfrage beantworten.
+- **Einsatz:** Automatisch aktiv
+- **Mehrwert:** Man gibt nicht versehentlich etwas frei, das man nicht gelesen hat.
+- **Version:** Claude Desktop 2.2553.0 (17.09.2026)
+
+#### Claude Desktop: `allowedPluginMcpServers` begrenzt MCP-Server aus Plugins (eigener Provider)
+
+- **Was:** Ist der Schlüssel gesetzt, verbinden sich Cowork, Chat und Code nur mit MCP-Servern aus Plugins, deren URL zu einem Eintrag passt. `managedMcpServers` und Plugins der Organisation gelten zusätzlich. Lokale MCP-Server aus anderen Plugins startet die App dann nicht mehr. Spätere Änderungen: Seit 2.16120.0 sperrt `deniedPluginMcpServers` Server auch dann, wenn diese Liste sie erlaubt. Seit 3.1623.4 laufen lokale Server aus `managed-mcp.json` wieder, wenn sie `${VAR}` nur in `env` verwenden.
+- **Einsatz:** `allowedPluginMcpServers` mit URL-Mustern setzen; eine leere Liste erlaubt keinen. Das Setup-Fenster kann leere Listen jetzt auch für `allowedWorkspaceFolders` anlegen.
+- **Mehrwert:** Plugins bleiben nutzbar, ohne dass sie beliebige Server anbinden.
+- **Version:** Claude Desktop 2.2553.0 (17.09.2026)
+
+#### Claude Desktop: Integrierter Browser mit `builtinBrowserEnabled` (eigener Provider)
+
+- **Was:** Administratoren können in Cowork und Code einen integrierten Browser anbieten und festlegen, welche Seiten Claude darin öffnet. Spätere Änderungen: Seit 2.9939.2 fragt Claude auch bei der Voreinstellung `allow` auf markierten Seiten nach. Seit 19.9903.0 gilt die Sperrliste auch im Modus `block`. Seit 20.3155.1 laden erlaubte Seiten im Modus `block` Inhalte fremder Seiten.
+- **Einsatz:** `builtinBrowserEnabled: true`, dazu `builtinBrowserDefaultDomainPolicy` (`allow` oder `block`), `builtinBrowserAllowedDomains` und `builtinBrowserBlockedDomains`.
+- **Mehrwert:** Claude kann Webseiten bedienen, und die Organisation bestimmt den Umfang.
+- **Version:** Claude Desktop 2.2553.0 (17.09.2026)
+
+#### Claude Desktop: Credential-Helper für Windows und mit Argumenten (eigener Provider)
+
+- **Was:** `inferenceCredentialHelperWindows` nennt den absoluten Pfad des Helpers auf Windows-Geräten und ersetzt dort `inferenceCredentialHelper`. `inferenceCredentialHelperArgs` übergibt dem Helper-Skript eine Liste von Argumenten in fester Reihenfolge.
+- **Einsatz:** Beide Schlüssel in der verwalteten Konfiguration setzen. Ohne Argumentliste startet das Skript wie bisher.
+- **Mehrwert:** Eine Konfiguration und ein Skript genügen für mehrere Betriebssysteme und Umgebungen.
+- **Version:** Claude Desktop 2.2553.0 (17.09.2026, Windows-Pfad) und 2.110.0 (15.09.2026, Argumente)
+
+#### ⚠ Claude Desktop: `inferenceFoundryResource` braucht bei selbst eingetragener Bootstrap-URL eine Freigabe (eigener Provider)
+
+- **Was:** Liefert eine Bootstrap-URL, die der Nutzer selbst eingetragen hat, den Namen der Foundry-Ressource, muss er ihn bestätigen. Lehnt er ab, beendet sich die App. Betroffene Installationen fragen nach dem Update einmal. Werte aus der Geräteverwaltung lösen keine Abfrage aus, ebenso wenig eine Bootstrap-URL, die von dort stammt oder unter `trustBootstrapDelivery: true` fällt.
+- **Einsatz:** Nutzer auf die einmalige Abfrage vorbereiten oder die URL über die Geräteverwaltung setzen.
+- **Mehrwert:** Eine fremde Konfiguration kann Anfragen nicht unbemerkt an eine andere Ressource leiten.
+- **Version:** Claude Desktop 2.2553.0 (17.09.2026)
+
+#### ⚠ Claude Desktop: Sperren für `Bash` gelten auch für PowerShell (eigener Provider)
+
+- **Was:** Ein Eintrag `Bash` in `disabledBuiltinTools` oder `builtinToolPolicy` wirkte auf Windows-PCs ohne Git for Windows nicht auf PowerShell-Befehle. `Bash(**)` zählt jetzt als `Bash`.
+- **Einsatz:** Automatisch aktiv. Betroffene Windows-Geräte auf mindestens 2.2553.0 bringen.
+- **Mehrwert:** Eine Shell-Sperre gilt auf allen Geräten.
+- **Version:** Claude Desktop 2.2553.0 (17.09.2026)
+
+#### Claude Desktop: „Customize“ als ganze Seite, Vorlage für den Salesforce-Marketplace (eigener Provider)
+
+- **Was:** Skills, Plugins und Konnektoren haben je eine Liste mit Suche, Add-Menü und eigener Seite pro Eintrag; sie ersetzen die Tabellen in den Einstellungen. Memory liegt jetzt unter „Settings“. Das Setup-Fenster bietet eine Vorlage für den Marketplace von Salesforce. Spätere Änderung: Seit 19.28495.1 zeigt die Vorlage auf das allgemein verfügbare Plugin; in älteren Einträgen `claude-prod` durch `claude-prod-ga` ersetzen.
+- **Einsatz:** „Customize“ öffnen; die Vorlage steht in der Marketplace-Auswahl des Setup-Fensters.
+- **Mehrwert:** Erweiterungen lassen sich schneller finden und verwalten.
+- **Version:** Claude Desktop 2.2553.0 (17.09.2026)
+
+#### Claude Desktop: Weniger Fehler bei Modellliste, Proxy und Konfigurationsabruf (eigener Provider)
+
+- **Was:** (1) Lieferte ein Gateway `<id>` und `<id>[1m]`, stand das Modell doppelt in der Auswahl; jetzt erscheinen das Modell und seine Zeile für 1M-Kontext. (2) Mit `egressProxyUrl` luden Modellliste, Konfiguration oder ein MCP-Server nach dem Start manchmal nicht. (3) Bei abgelehntem API-Key rief die App ihre Konfiguration pausenlos neu ab. (4) `/status` im Code-Tab zeigte ein Platzhalterkonto statt der eigenen Identität. (5) Unter macOS bot die App einen Sprach-Kurzbefehl an, der nicht funktionieren konnte.
+- **Einsatz:** Automatisch aktiv
+- **Mehrwert:** Weniger Fehlersuche und weniger Last auf dem Konfigurationsserver.
+- **Version:** Claude Desktop 2.2553.0 (17.09.2026)
+
+#### Claude Desktop: SSH- und WSL-Sessions laufen im Hintergrund weiter
+
+- **Was:** Untätige SSH- und WSL-Sessions im Hintergrund werden nicht mehr beendet. Sie stockten zudem nach jeder Antwort bis zu 10 Minuten, wenn die App geschlossen war oder der Computer schlief. Bricht die Verbindung beim Senden ab, prüft die App nun, ob die Nachricht ankam, und stellt sie nach der Wiederherstellung zu.
+- **Einsatz:** Automatisch aktiv
+- **Mehrwert:** Lange Aufgaben auf entfernten Rechnern kommen ohne Aufsicht voran.
+- **Version:** Claude Desktop 2.110.0 (15.09.2026)
+
+#### Claude Desktop: Freigaben erscheinen in eigenen Fenstern, Entwürfe bleiben erhalten
+
+- **Was:** (1) Freigaben und Rückfragen fehlten in ausgelagerten Fenstern und geteilten Bereichen, sobald das Hauptfenster den Code-Tab verließ. (2) Text im Eingabefeld verschwand manchmal samt Undo-Verlauf. (3) Ein sehr großer ungesendeter Prompt ließ die App einfrieren; er kommt jetzt als bearbeitbarer Anhang „Saved draft“ zurück. (4) Die Kalenderansicht der Routinen ist entfernt, sie erscheinen immer als Karten.
+- **Einsatz:** Automatisch aktiv
+- **Mehrwert:** Sessions warten nicht unbemerkt, und Eingaben gehen nicht verloren.
+- **Version:** Claude Desktop 2.110.0 (15.09.2026)
+
+#### Claude Desktop: `chromiumFlags` umgeht Probleme mit Grafiktreibern
+
+- **Was:** Die neue Einstellung übergibt GPU-Schalter, bevor die Grafik startet. Das geht auch bei der App aus dem Microsoft Store, die keine Kommandozeilen-Schalter annimmt. Nach wiederholten Abstürzen erklärt die Fehlerseite, was passiert ist, und bietet „Restart Claude“ an; die Wartezeit zwischen den Versuchen steigt.
+- **Einsatz:** In `claude_desktop_config.json` unter `chromiumFlags` zum Beispiel `--disable-gpu` eintragen und die App neu starten.
+- **Mehrwert:** Bei Treiberabstürzen oder Darstellungsfehlern bleibt die App nutzbar.
+- **Version:** Claude Desktop 2.110.0 (15.09.2026)
+
+#### Claude Desktop: Erste Nachricht wird nicht doppelt gesendet, Windows-Updates frieren die App nicht ein
+
+- **Was:** (1) Die erste Nachricht eines Chats wurde nach dem Neuladen teils doppelt gesendet, scheiterte mit „Missing files“ oder führte auf eine leere Seite zurück. (2) Bearbeitete Nachrichten gingen bei jedem Enter erneut raus. (3) Unter Windows fror die App beim Herunterladen eines Updates ein oder startete nicht, wenn die Einstellungsdatei kurz gesperrt war. (4) Nach einem einzelnen Netz- oder Serverfehler verlangte der Code-Tab manchmal eine neue Anmeldung.
+- **Einsatz:** Automatisch aktiv
+- **Mehrwert:** Weniger doppelte Anfragen und ein stabilerer Start.
+- **Version:** Claude Desktop 2.110.0 (15.09.2026)
+
+#### Claude Desktop: Cowork behebt Fehler bei Ordnern, Artefakten und Freigaben
+
+- **Was:** (1) Dispatch lehnte Freigaben für Browser, Computer Use und Webseiten manchmal ab, bevor man antworten konnte. (2) Bei zwei verbundenen Ordnern gleichen Namens scheiterte das Löschen, und in einem neu verbundenen Ordner `.claude` sah Claude teils falsche Dateien. (3) Bestehende Artefakte ließen sich nicht lesen oder ändern. (4) Unter Windows starten Aufgaben zuverlässiger, auch mit Netzlaufwerken und Profilcontainern wie FSLogix. (5) „Reconnect“ an verwalteten Konnektoren meldet nach abgelaufener SSO-Sitzung wieder an.
+- **Einsatz:** Automatisch aktiv
+- **Mehrwert:** Aufgaben arbeiten mit den richtigen Dateien und brechen seltener ab.
+- **Version:** Claude Desktop 2.110.0 (15.09.2026)
+
+#### Claude Desktop: Windows-Update behebt fehlenden Dateizugriff in Cowork
+
+- **Was:** Cowork konnte auf Windows-PCs die Dateien des Nutzers nicht erreichen. Microsoft hat den Fehler mit einem Windows-Update behoben; ein Update von Claude Desktop ist nicht nötig.
+- **Einsatz:** Das neueste Windows-Update installieren und neu starten: KB5129195 (Windows 11 24H2/25H2), KB5129242 (Windows 11 23H2) oder KB5129236 (Windows 10 21H2/22H2).
+- **Mehrwert:** Cowork arbeitet unter Windows wieder mit lokalen Dateien.
+- **Version:** ohne App-Version (Hinweis vom 14.09.2026)
+
+#### Claude Desktop: Azure AI Foundry über ein eigenes Gateway (eigener Provider)
+
+- **Was:** `inferenceFoundryBaseUrl` leitet Foundry-Anfragen aus Chat, Cowork und Code über ein eigenes Gateway oder einen Proxy statt an den Endpunkt der Ressource.
+- **Einsatz:** `inferenceFoundryBaseUrl` auf denselben Wert setzen wie `ANTHROPIC_FOUNDRY_BASE_URL` in Claude Code.
+- **Mehrwert:** Protokollierung und Zugriffskontrolle laufen für alle Bereiche über eine Stelle.
+- **Version:** Claude Desktop 2.110.0 (15.09.2026)
+
+#### Claude Desktop: `redirectHost` für Identity Provider, die nur `localhost` annehmen (eigener Provider)
+
+- **Was:** Der Host der Redirect-URI bei der Browser-Anmeldung ist einstellbar, und zwar in `bootstrapOidc`, `inferenceGatewayOidc` und `inferenceVertexWorkforceOidc`. Voreinstellung bleibt `127.0.0.1`.
+- **Einsatz:** `redirectHost` im jeweiligen Block auf `localhost` setzen.
+- **Mehrwert:** Die Anmeldung klappt auch bei Anbietern, die `127.0.0.1` ablehnen.
+- **Version:** Claude Desktop 2.110.0 (15.09.2026)
+
+#### Claude Desktop: `scheduledTasksEnabled` schaltet geplante Aufgaben ab (eigener Provider)
+
+- **Was:** Mit `false` verschwindet die Seite „Scheduled“ in Cowork und Code, bestehende Aufgaben laufen nicht mehr, und Claude kann keine neuen planen. Spätere Änderung: Laut 6.28899.6 schaltet `false` alle geplanten Aufgaben ab dem nächsten Start jeder Session ab. Außerdem behoben: Nach abgelaufener Provider-Anmeldung fielen Aufgaben still aus; jetzt warten sie auf die neue Anmeldung, und Fehlstarts werden gemeldet.
+- **Einsatz:** `scheduledTasksEnabled: false` in der verwalteten Konfiguration.
+- **Mehrwert:** Organisationen können unbeaufsichtigte Läufe verbieten, und Ausfälle fallen auf.
+- **Version:** Claude Desktop 2.110.0 (15.09.2026)
+
+#### Claude Desktop: Standardmodell und Effort-Stufe zentral vorgeben (eigener Provider)
+
+- **Was:** `defaultModelEffort` legt die Effort-Stufe fest, mit der das Standardmodell startet. `maxEffort` an einem Eintrag in `inferenceModels` blendet höhere Stufen aus und begrenzt Code-Sessions. `alwaysStartWithDefaultModel` startet jedes neue Gespräch mit dem Standardmodell und speichert eigene Änderungen nicht mehr als Vorgabe. Der Code-Tab zeigt Effort jetzt neben dem Modellnamen. Spätere Änderung: Erst seit 5.1231.0 übernehmen neue Code-Sessions dabei nicht mehr Modell und Effort der letzten Session im Ordner.
+- **Einsatz:** Die drei Schlüssel in der verwalteten Konfiguration setzen.
+- **Mehrwert:** Kosten bleiben planbar, weil teure Einstellungen nicht zur Gewohnheit werden.
+- **Version:** Claude Desktop 2.110.0 (15.09.2026)
+
+#### ⚠ Claude Desktop: Modellauswahl folgt dem Modellkatalog von Anthropic (eigener Provider)
+
+- **Was:** Namen, Beschreibungen und Effort-Optionen kommen aus Anthropics signiertem Katalog. Die App ruft ihn alle 5 bis 15 Minuten von `downloads.claude.ai` ab und nutzt sonst die letzte oder die mitgelieferte Fassung. Die eigene Modellliste und ihre Reihenfolge bleiben. Spätere Änderung: Seit 2.37337.1 folgt die Auswahl bei `modelCatalogEnabled: false` dem mitgelieferten Katalog. Außerdem erscheinen gleichnamige Modelle eines Gateways nun unterscheidbar unter „More models“.
+- **Einsatz:** `modelCatalogEnabled: false` verhindert den Abruf, `modelCatalogUrl` nutzt einen internen Spiegel samt Signaturdatei.
+- **Mehrwert:** Neue Modelle sind ohne App-Update richtig beschriftet.
+- **Version:** Claude Desktop 2.110.0 (15.09.2026)
+
+#### ⚠ Claude Desktop: Chat analysiert Dateien ohne Rückfrage (eigener Provider)
+
+- **Was:** Chat fragt nicht mehr, wenn Claude eine erzeugte Datei übergibt. Mit erweiterter Dateianalyse entfällt auch die Rückfrage bei jedem Analyseschritt. Aktionen von Konnektoren brauchen weiter eine Freigabe. Der damalige Schalter `chatAdvancedFileAnalysisEnabled` ist inzwischen durch `desktopHome` ersetzt.
+- **Einsatz:** Wer die Rückfragen in Chat und Cowork behalten will, setzt `"Bash": "ask"` in `builtinToolPolicy`.
+- **Mehrwert:** Dateianalysen laufen ohne ständiges Bestätigen durch.
+- **Version:** Claude Desktop 2.110.0 (15.09.2026)
+
+#### ⚠ Claude Desktop: Regeln für MCP-Tools gelten für alle Plugins (eigener Provider)
+
+- **Was:** Einträge in `managedMcpServers` und `orgPluginSettings` wirken jetzt auf MCP-Server aus jedem installierten Plugin, auch auf lokale. Regeln greifen zudem bei Tool-Namen mit Punkten oder Leerzeichen. Spätere Änderung: Seit 6.28899.2 entfernt `allow` die Rückfrage auch bei Plugins aus `allowedPluginMarketplaces`.
+- **Einsatz:** Ein Eintrag mit `transport: "policy-only"` legt Rechte für den Server eines Plugins fest, ohne seinen Start zu beschreiben. Bestehende Regeln prüfen, weil sie nun weiter reichen.
+- **Mehrwert:** Tool-Rechte lassen sich zentral steuern, egal woher der Server kommt.
+- **Version:** Claude Desktop 2.110.0 (15.09.2026)
+
+#### ⚠ Claude Desktop: SSH läuft auf macOS und Linux über das OpenSSH des Geräts (eigener Provider)
+
+- **Was:** Code-Sessions verbinden sich standardmäßig über das Programm `ssh`, sodass Kerberos und Optionen aus `ssh_config` gelten. Spätere Änderungen: Seit 2.37337.1 zählt ein unlesbarer Wert von `sshTransport` als `builtin`. Seit 4.16336.0 nutzt auch Windows für neue Hosts OpenSSH.
+- **Einsatz:** Automatisch aktiv. `sshTransport: "builtin"` (Beta) behält die eingebaute Bibliothek.
+- **Mehrwert:** Die vorhandene SSH-Einrichtung der Organisation gilt auch in Claude.
+- **Version:** Claude Desktop 2.110.0 (15.09.2026)
+
+#### Claude Desktop: Klarere Anmeldefehler, sichere Konfigurationskopien, Logs an einem Ort (eigener Provider)
+
+- **Was:** (1) Fehlerkarten zeigen den passenden Hinweis zum verwendeten Zugang, und ein 403 des Gateways gilt als Fehler des Providers. (2) War die Konfigurationsdatei kurz gesperrt, speicherte „Duplicate“ eine leere Kopie, und die Anmeldung per API-Key überschrieb die Konfiguration. (3) „Instructions for Claude“ erschien nach dem Speichern leer. (4) Unter macOS liegen auch die Logs der Arbeitsumgebung in `~/Library/Logs/Claude-3p`.
+- **Einsatz:** Automatisch aktiv. Skripte, die Logs aus `~/Library/Logs/Claude` einsammeln, auf den neuen Pfad umstellen.
+- **Mehrwert:** Der Support findet Ursachen schneller, und Konfigurationen gehen nicht verloren.
+- **Version:** Claude Desktop 2.110.0 (15.09.2026)
 
 ### Woche 53 (29. Dezember 2026, 06:00 UTC) — keine neue Version; Nachtrag Claude Desktop 2.7032.0, 2.2553.13 und 2.2553.1 (22./21./18.09.): Opus 5.5, `AGENTS.md` im Code-Tab, MCP-Server laufen per SSH auf dem Host weiter, Anmeldung über den eigenen Identity Provider, `keepAwakeEnabled`
 
